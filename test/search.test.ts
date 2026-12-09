@@ -7,6 +7,8 @@ import { parseQuery } from '../src/search/query.js';
 import { retrieve } from '../src/search/retrieve.js';
 import { evidenceVerified, norm, profileBlob } from '../src/search/text.js';
 import { templateRerank } from '../src/search/rerank.js';
+import { blendScore } from '../src/search/index.js';
+import type { Route } from '../src/route/score.js';
 
 const ASOF = '2026-12-09';
 
@@ -87,6 +89,14 @@ test('templateRerank (no-LLM fallback) never invents claims: reason quotes the p
   const out = templateRerank(r.candidates, 'no key');
   assert.equal(out.items[0].source, 'template');
   assert.match(out.items[0].reason, /Angel investor/);
+});
+
+test('blendScore: a group member does not outrank a better-fitting stranger just by being reachable', () => {
+  const route = (strength: Route['strength'], score: number) => ({ strength, score }) as Route;
+  const jonas = blendScore(60, route('self', 100)); // VC, weaker fit, group member
+  const florian = blendScore(70, route('light', 26)); // explicit angel, weak route
+  assert.ok(florian > jonas, `${florian} should beat ${jonas}`);
+  assert.equal(blendScore(80, null), Math.round(0.85 * 80));
 });
 
 test('merge arbitration: when CSV and enrichment disagree, the headline decides which employer is current', () => {

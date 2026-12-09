@@ -1,4 +1,4 @@
-import { AS_OF, FIT_WEIGHT, MIN_FIT_TO_SHOW, RERANK_TOP_N, RESULTS_PER_QUERY } from '../config.js';
+import { AS_OF, FIT_WEIGHT, MIN_FIT_TO_SHOW, RERANK_TOP_N, RESULTS_PER_QUERY, SELF_ROUTE_RANK_SCORE } from '../config.js';
 import { majorityRole } from '../ingest/merge.js';
 import { type Route, routesFor } from '../route/score.js';
 import type { Person } from '../types.js';
@@ -61,7 +61,7 @@ export class Searcher {
       const p = byId.get(it.id)!;
       const routes = routesFor(p, AS_OF);
       const best = routes[0] ?? null;
-      const finalScore = Math.round(FIT_WEIGHT * it.fit + (1 - FIT_WEIGHT) * (best?.score ?? 0));
+      const finalScore = blendScore(it.fit, best);
       return { p, it, routes, best, finalScore };
     });
     rows.sort((a, b) => b.finalScore - a.finalScore || b.it.fit - a.it.fit);
@@ -107,6 +107,12 @@ export class Searcher {
       results,
     };
   }
+}
+
+/** FIT_WEIGHT * fit + (1 - FIT_WEIGHT) * route. A group member's "self" route counts as a neutral value, not 100. */
+export function blendScore(fit: number, route: Route | null): number {
+  const routeScore = !route ? 0 : route.strength === 'self' ? SELF_ROUTE_RANK_SCORE : route.score;
+  return Math.round(FIT_WEIGHT * fit + (1 - FIT_WEIGHT) * routeScore);
 }
 
 function dataNotes(p: Person): string[] {

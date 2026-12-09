@@ -33,7 +33,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 4813,
     "completion": 2467
@@ -155,41 +155,6 @@
    },
    {
     "rank": 3,
-    "id": "linkedin.com/in/jonas-weber",
-    "name": "Jonas Weber",
-    "linkedin": "https://www.linkedin.com/in/jonas-weber",
-    "isGroupMember": true,
-    "role": "Principal @ Atlantic Labs",
-    "headline": "Principal @ Atlantic Labs | pre-seed & seed",
-    "location": "Berlin, Germany",
-    "fit": 60,
-    "match": "partial",
-    "reason": "Invests in pre-seed and seed startups in Berlin but no explicit mention of B2B SaaS or angel investing.",
-    "evidence": "I invest in technical founders at pre-seed and seed.",
-    "evidenceVerified": true,
-    "concerns": "No explicit B2B SaaS or angel investor mention",
-    "finalScore": 66,
-    "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 100,
-     "strength": "self",
-     "signals": [
-      "member of the group, ask directly"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 0,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
-    "dataNotes": []
-   },
-   {
-    "rank": 4,
     "id": "linkedin.com/in/florian-achterberg",
     "name": "Florian Achterberg",
     "linkedin": "https://www.linkedin.com/in/florian-achterberg",
@@ -226,6 +191,41 @@
     "dataNotes": [
      "sources disagree on current role: csv \"Personio / VP Operations\" vs enrichment \"Langdock / Head of Operations\" (csv used: headline names the csv employer)"
     ]
+   },
+   {
+    "rank": 4,
+    "id": "linkedin.com/in/jonas-weber",
+    "name": "Jonas Weber",
+    "linkedin": "https://www.linkedin.com/in/jonas-weber",
+    "isGroupMember": true,
+    "role": "Principal @ Atlantic Labs",
+    "headline": "Principal @ Atlantic Labs | pre-seed & seed",
+    "location": "Berlin, Germany",
+    "fit": 60,
+    "match": "partial",
+    "reason": "Invests in pre-seed and seed startups in Berlin but no explicit mention of B2B SaaS or angel investing.",
+    "evidence": "I invest in technical founders at pre-seed and seed.",
+    "evidenceVerified": true,
+    "concerns": "No explicit B2B SaaS or angel investor mention",
+    "finalScore": 59,
+    "bestRoute": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 100,
+     "strength": "self",
+     "signals": [
+      "member of the group, ask directly"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 0,
+      "personal": 0
+     }
+    },
+    "runnerUp": null,
+    "dataNotes": []
    },
    {
     "rank": 5,
@@ -300,7 +300,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 4188,
     "completion": 2126
@@ -773,7 +773,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 4462,
     "completion": 2370
@@ -1269,7 +1269,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 2824,
     "completion": 982
@@ -1371,7 +1371,7 @@
     "evidence": "Logistics Lead @ Zalando (2015-03 to 2020-12)",
     "evidenceVerified": true,
     "concerns": "No current Zalando role",
-    "finalScore": 49,
+    "finalScore": 42,
     "bestRoute": {
      "owner": "tom",
      "ownerName": "Tom Okafor",
@@ -1771,7 +1771,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 4615,
     "completion": 1829
@@ -2313,7 +2313,7 @@
   "rerank": {
    "source": "llm",
    "model": "gpt-4.1-mini",
-   "cached": false,
+   "cached": true,
    "usage": {
     "prompt": 4248,
     "completion": 1605

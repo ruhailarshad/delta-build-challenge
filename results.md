@@ -4,7 +4,7 @@ Data as of 2026-12-09. Fit = how well the profile matches the request (0-100). R
 
 ## 1. Angel investors in Berlin who have backed B2B SaaS at pre-seed
 
-_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Katrin Vogelsang**: Co-Founder & CTO @ 1Komma5°, Berlin, Germany
 - Fit 100/100 (strong), overall 95. Angel investor in Berlin with explicit evidence of backing 40+ pre-seed B2B SaaS startups, writing €25-50k first cheques mostly in Berlin.
@@ -20,17 +20,17 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 - Also: Priya Nair (light, 31/100)
 - Data note: sources disagree on current role: csv "Quillbase / CEO & Co-Founder" vs enrichment "Personio / CEO & Co-Founder" (csv used: headline names the csv employer)
 
-**3. Jonas Weber** (group member): Principal @ Atlantic Labs, Berlin, Germany
-- Fit 60/100 (partial), overall 66. Invests in pre-seed and seed startups in Berlin but no explicit mention of B2B SaaS or angel investing.
-- Evidence: "I invest in technical founders at pre-seed and seed."
-- Concern: No explicit B2B SaaS or angel investor mention
-- Best route: **Jonas Weber** (self, 100/100): member of the group, ask directly
-
-**4. Florian Achterberg**: VP Operations @ Personio, Berlin, Germany
+**3. Florian Achterberg**: VP Operations @ Personio, Berlin, Germany
 - Fit 70/100 (strong), overall 63. Berlin-based angel investing in early B2B software companies at pre-seed and seed stages, with 15 investments so far.
 - Evidence: "On the side I angel invest in early B2B software companies (pre-seed and seed), around 15 investments so far"
 - Best route: **Lerato Mokoena** (light, 26/100): 5 messages (0 sent / 5 received, one-way, incoming only) in 1 conversation; last message 910 days ago; LinkedIn connection since 2024-07 (2.4 years)
 - Data note: sources disagree on current role: csv "Personio / VP Operations" vs enrichment "Langdock / Head of Operations" (csv used: headline names the csv employer)
+
+**4. Jonas Weber** (group member): Principal @ Atlantic Labs, Berlin, Germany
+- Fit 60/100 (partial), overall 59. Invests in pre-seed and seed startups in Berlin but no explicit mention of B2B SaaS or angel investing.
+- Evidence: "I invest in technical founders at pre-seed and seed."
+- Concern: No explicit B2B SaaS or angel investor mention
+- Best route: **Jonas Weber** (self, 100/100): member of the group, ask directly
 
 **5. Moritz Lindqvist**: Investment Associate @ Project A, Berlin, Germany
 - Fit 30/100 (partial), overall 29. Berlin-based business angel with B2B SaaS experience but no explicit mention of pre-seed investing.
@@ -41,7 +41,7 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 
 ## 2. Someone who has scaled a sales team in DACH from zero to 20+ people and could advise us
 
-_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Bettina Kowalczyk**: Business Development @ N26, Munich, Germany
 - Fit 95/100 (strong), overall 87. Explicitly grew DACH sales team from 3 to 40 at Personio and advises seed to Series A companies on sales teams.
@@ -111,7 +111,7 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 
 ## 3. Senior backend engineers with Python and Postgres who might be open to a new role
 
-_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Tobias Reinholt**: DevOps Engineer @ Klarvio, Berlin, Germany
 - Fit 90/100 (strong), overall 85. Senior backend engineer with 8 years experience, Python and PostgreSQL skills, located in Berlin, open to new role.
@@ -182,7 +182,7 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 
 ## 4. Who could introduce me to someone at Zalando working on logistics or supply chain?
 
-_Funnel: 547 people -> 21 after company filter (Zalando) -> 21 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 21 after company filter (Zalando) -> 21 reranked by gpt-4.1-mini (cached)._
 
 **1. Svenja Albrecht**: Director Logistics Operations @ Zalando, Berlin, Germany
 - Fit 95/100 (strong), overall 95. Currently Director Logistics Operations at Zalando with supply chain and operations skills.
@@ -197,7 +197,7 @@ _Funnel: 547 people -> 21 after company filter (Zalando) -> 21 reranked by gpt-4
 - Data note: sources disagree on current role: csv "Zalando / Senior Supply Chain Analyst" vs enrichment "Klarvio / Recruiter" (csv used: headline names the csv employer)
 
 **3. Tom Okafor** (group member): Advisor & Angel @ Self-employed, Hamburg, Germany
-- Fit 40/100 (partial), overall 49. Worked as Logistics Lead at Zalando in the past but no current role at Zalando.
+- Fit 40/100 (partial), overall 42. Worked as Logistics Lead at Zalando in the past but no current role at Zalando.
 - Evidence: "Logistics Lead @ Zalando (2015-03 to 2020-12)"
 - Concern: No current Zalando role
 - Best route: **Tom Okafor** (self, 100/100): member of the group, ask directly
@@ -255,7 +255,7 @@ _Funnel: 547 people -> 21 after company filter (Zalando) -> 21 reranked by gpt-4
 
 ## 5. Climate tech founders who raised a seed round in the last two years
 
-_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Amara Nwosu**: Founder & CEO @ Brightloop, Berlin, Germany
 - Fit 95/100 (strong), overall 89. Founder of Brightloop, a climate tech company, closed seed round in March 2026.
@@ -331,7 +331,7 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 
 ## 6. A fractional CFO with experience of fundraising for German GmbHs
 
-_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini._
+_Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Anja Riedel**: Chief of Staff @ Delivery Hero, Berlin, Germany
 - Fit 95/100 (strong), overall 86. Explicit experience as fractional CFO for startups including 12 financing rounds for German GmbHs.
