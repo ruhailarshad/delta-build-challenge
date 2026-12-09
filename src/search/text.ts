@@ -94,7 +94,16 @@ export function evidenceVerified(evidence: string, blob: string): boolean {
     .split(/[;|…]|\.\.\.|\.\s+|\.$/)
     .map((x) => norm(x).replace(/^[\s.,"'-]+|[\s.,"'-]+$/g, ''))
     .filter((x) => x.length >= 3);
-  return parts.length > 0 && parts.every((x) => blob.includes(x));
+  if (parts.length > 0 && parts.every((x) => blob.includes(x))) return true;
+  // The model sometimes joins the end of one field to the start of the next with no separator.
+  // Accept if at least 90% of the quote's three-word runs exist in the profile (a join breaks only ~2).
+  const grams = (s: string) => {
+    const w = norm(s).match(/[\p{L}\p{N}€°]+/gu) ?? [];
+    return w.length < 3 ? [] : w.slice(0, -2).map((_, i) => `${w[i]} ${w[i + 1]} ${w[i + 2]}`);
+  };
+  const have = new Set(grams(blob));
+  const want = grams(evidence);
+  return want.length >= 8 && want.filter((g) => have.has(g)).length / want.length >= 0.9;
 }
 
 /** Normalise for substring checks: lowercase, collapse whitespace and quote variants. */
