@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network search: Lerato, Jonas, Priya and Tom</title>
+<style>
+  :root {
+    --ink: #1b2433;
+    --ink-soft: #4a5568;
+    --paper: #f6f8fa;
+    --card: #ffffff;
+    --fog: #e3e8ee;
+    --fog-deep: #cdd5df;
+    --cold: #8fa3b8;
+    --warm: #d9962b;
+    --verified: #1f7a6d;
+    --caution: #a4441f;
+    --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body {
+    margin: 0; color: var(--ink); font: 15px/1.55 var(--sans);
+    display: grid; grid-template-columns: 19rem minmax(0, 1fr); min-height: 100vh;
+  }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+
+  /* ---------- left rail: the six requests ---------- */
+  nav { border-right: 1px solid var(--fog-deep); padding: 1.75rem 1.25rem 2rem; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+  .brand { font: 600 1.05rem/1.25 var(--serif); margin: 0 0 .25rem; }
+  .group { color: var(--ink-soft); font-size: .85rem; margin: 0 0 1.5rem; }
+  [role="tablist"] { display: flex; flex-direction: column; gap: .25rem; }
+  [role="tab"] {
+    all: unset; box-sizing: border-box; cursor: pointer; display: block; width: 100%;
+    padding: .7rem .8rem; border-radius: 6px; border-left: 4px solid transparent; color: var(--ink-soft);
+  }
+  [role="tab"]:hover { background: var(--fog); }
+  [role="tab"][aria-selected="true"] { background: var(--card); color: var(--ink); border-left-color: var(--ink); box-shadow: 0 1px 0 var(--fog-deep); }
+  [role="tab"]:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .tab-q { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: .9rem; line-height: 1.4; }
+  .tab-n { display: block; margin-top: .25rem; font-size: .78rem; color: var(--ink-soft); }
+
+  /* ---------- main ---------- */
+  main { padding: 2rem clamp(1.25rem, 4vw, 3.5rem) 4rem; max-width: 62rem; }
+  h1 { font: 600 clamp(1.5rem, 2.6vw, 2rem)/1.2 var(--serif); margin: 0 0 .6rem; max-width: 36ch; text-wrap: balance; }
+  .funnel { color: var(--ink-soft); margin: 0 0 .35rem; max-width: 70ch; }
+  .warn { color: var(--caution); margin: .25rem 0 0; }
+  .list { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; gap: 1.1rem; }
+
+  /* ---------- card ---------- */
+  .card { background: var(--card); border: 1px solid var(--fog-deep); border-radius: 10px; padding: 1.25rem 1.4rem 1.2rem; }
+  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.25rem; align-items: start; }
+  .name { font: 600 1.3rem/1.2 var(--serif); margin: 0; }
+  .rank { color: var(--ink-soft); font: 400 .95rem var(--serif); margin-right: .45rem; }
+  .badge { display: inline-block; margin-left: .5rem; padding: .05rem .5rem; border-radius: 99px; background: var(--fog); color: var(--ink-soft); font: 500 .75rem/1.5 var(--sans); vertical-align: .15em; }
+  .role { margin: .2rem 0 0; }
+  .where { color: var(--ink-soft); font-size: .88rem; margin: .1rem 0 0; }
+  .fit { text-align: right; min-width: 5.5rem; }
+  .fit-num { font: 600 2.6rem/1 var(--serif); letter-spacing: -.02em; }
+  .fit-lab { display: block; color: var(--ink-soft); font-size: .8rem; margin-top: .15rem; }
+  .fit-bar { height: 4px; background: var(--fog); border-radius: 2px; margin-top: .45rem; overflow: hidden; }
+  .fit-bar i { display: block; height: 100%; background: var(--ink); }
+
+  .reason { margin: .9rem 0 0; max-width: 68ch; }
+  .evidence { margin: .8rem 0 0; padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--verified); color: var(--ink-soft); font: italic 400 .95rem/1.5 var(--serif); max-width: 68ch; }
+  .evidence.unverified { border-left-color: var(--caution); }
+  .check { display: block; font: 500 .78rem var(--sans); font-style: normal; color: var(--verified); margin-top: .2rem; }
+  .unverified .check { color: var(--caution); }
+  .concern { margin: .6rem 0 0; font-size: .88rem; color: var(--caution); }
+
+  /* ---------- the route: a thread from the group member to the person ---------- */
+  .route { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--fog); }
+  .route-head { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: baseline; }
+  .route-who { font-weight: 600; }
+  .route-lab { font-size: .85rem; color: var(--ink-soft); }
+  .thread { display: grid; grid-template-columns: auto minmax(4rem, 1fr) auto; align-items: center; gap: .6rem; margin-top: .55rem; }
+  .node { font-size: .82rem; padding: .15rem .6rem; border: 1px solid var(--fog-deep); border-radius: 99px; background: var(--paper); white-space: nowrap; }
+  .track { height: 8px; border-radius: 4px; background: var(--fog); position: relative; overflow: hidden; }
+  .track i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; }
+  .signals { margin: .6rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: .88rem; }
+  .signals li { margin: .1rem 0; }
+  .also { margin-top: .8rem; display: grid; grid-template-columns: auto minmax(3rem, 8rem); align-items: center; gap: .6rem; font-size: .84rem; color: var(--ink-soft); }
+  .also .track { height: 4px; }
+
+  details { margin-top: .8rem; font-size: .86rem; color: var(--ink-soft); }
+  summary { cursor: pointer; width: fit-content; }
+  details ul { margin: .35rem 0 0; padding-left: 1.1rem; }
+
+  .foot { margin-top: 2.25rem; color: var(--ink-soft); font-size: .82rem; max-width: 70ch; }
+  .empty { margin-top: 2rem; padding: 1.25rem; border: 1px dashed var(--fog-deep); border-radius: 10px; max-width: 60ch; }
+  code { font-family: ui-monospace, Menlo, monospace; font-size: .85em; background: var(--fog); padding: .05rem .3rem; border-radius: 4px; }
+
+  @media (max-width: 860px) {
+    body { grid-template-columns: minmax(0, 1fr); }
+    nav, main { min-width: 0; }
+    .thread { grid-template-columns: auto minmax(2rem, 1fr) auto; }
+    .node { max-width: 7rem; overflow: hidden; text-overflow: ellipsis; }
+    .also { grid-template-columns: minmax(0, 1fr) 5rem; }
+    nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--fog-deep); padding: 1.25rem 1rem .75rem; }
+    [role="tablist"] { flex-direction: row; overflow-x: auto; padding-bottom: .5rem; }
+    [role="tab"] { width: 15rem; flex: none; border-left: 0; border-bottom: 4px solid transparent; }
+    [role="tab"][aria-selected="true"] { border-bottom-color: var(--ink); }
+    .top { grid-template-columns: 1fr; }
+    .fit { text-align: left; }
+    .fit-bar { max-width: 8rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .list > li { animation: settle .22s ease-out both; }
+    @keyframes settle { from { opacity: 0; transform: translateY(4px); } }
+  }
+</style>
+</head>
+<body>
+<nav aria-label="Requests">
+  <p class="brand">Network search</p>
+  <p class="group">Lerato, Jonas, Priya and Tom</p>
+  <div role="tablist" aria-orientation="vertical" id="tabs"></div>
+</nav>
+<main id="panel" role="tabpanel" tabindex="-1" aria-live="polite"></main>
+
+<script>
+const COLD = [143, 163, 184], WARM = [217, 150, 43];
+const mix = (score) => {
+  const t = Math.max(0, Math.min(1, score / 100));
+  return `rgb(${COLD.map((c, i) => Math.round(c + (WARM[i] - c) * t)).join(',')})`;
+};
+const STRENGTH = { self: 'in the group', strong: 'strong tie', solid: 'solid tie', light: 'light tie', weak: 'weak tie' };
+
+function h(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null) continue;
+    if (k === 'class') e.className = v;
+    else if (k === 'text') e.textContent = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) if (kid != null) e.append(kid.nodeType ? kid : document.createTextNode(kid));
+  return e;
+}
+const atToAt = (s) => s.replace(' @ ', ' at ');
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+
+function thread(route, thin) {
+  const track = h('div', { class: 'track', role: 'img', 'aria-label': `${route.score} out of 100` },
+    h('i', { style: `width:${Math.max(4, route.score)}%;background:${mix(route.score)}` }));
+  return track;
+}
+
+function routeBlock(r) {
+  const b = r.bestRoute;
+  if (!b) return h('div', { class: 'route' }, h('p', { class: 'route-lab', text: 'No route found in the group.' }));
+  const first = b.ownerName.split(' ')[0];
+  if (b.strength === 'self') return h('div', { class: 'route' }, h('div', { class: 'route-head' }, h('span', { class: 'route-who', text: `Ask ${first} directly` }), h('span', { class: 'route-lab', text: 'member of the group' })));
+  const head = h('div', { class: 'route-head' },
+    h('span', { class: 'route-who', text: `Ask ${b.ownerName}` }),
+    h('span', { class: 'route-lab', text: `${STRENGTH[b.strength]}, ${b.score} out of 100` }));
+  const line = h('div', { class: 'thread' },
+    h('span', { class: 'node', text: first }), thread(b), h('span', { class: 'node', text: r.name.split(' ')[0] }));
+  const sig = h('ul', { class: 'signals' }, b.signals.slice(0, 3).map((s) => h('li', { text: s })));
+  const also = r.runnerUp
+    ? h('div', { class: 'also' }, h('span', { text: `Also ${r.runnerUp.ownerName}, ${STRENGTH[r.runnerUp.strength]} (${r.runnerUp.score})` }), thread(r.runnerUp, true))
+    : null;
+  return h('div', { class: 'route' }, head, line, sig, also);
+}
+
+function card(r) {
+  const top = h('div', { class: 'top' },
+    h('div', {},
+      h('h3', { class: 'name' }, h('span', { class: 'rank', text: `${r.rank}.` }), r.name,
+        r.isGroupMember ? h('span', { class: 'badge', text: 'group member' }) : null,
+        r.linkedin ? null : h('span', { class: 'badge', text: 'not on LinkedIn' })),
+      h('p', { class: 'role', text: atToAt(r.role) }),
+      r.location ? h('p', { class: 'where', text: r.location }) : null),
+    h('div', { class: 'fit' },
+      h('span', { class: 'fit-num', text: r.fit }),
+      h('span', { class: 'fit-lab', text: `fit, ${r.match} match` }),
+      h('div', { class: 'fit-bar' }, h('i', { style: `width:${r.fit}%` }))));
+
+  const evidence = r.evidence
+    ? h('blockquote', { class: 'evidence' + (r.evidenceVerified ? '' : ' unverified') }, `“${r.evidence}”`,
+        h('span', { class: 'check', text: r.evidenceVerified ? 'Quote found in the profile' : 'Quote not found in the profile, so fit is capped at 50' }))
+    : null;
+
+  const notes = r.dataNotes.length
+    ? h('details', {}, h('summary', { text: `Data caveats (${r.dataNotes.length})` }), h('ul', {}, r.dataNotes.map((n) => h('li', { text: n }))))
+    : null;
+
+  return h('li', {}, h('article', { class: 'card' },
+    top,
+    h('p', { class: 'reason', text: r.reason }),
+    evidence,
+    r.concerns ? h('p', { class: 'concern', text: r.concerns }) : null,
+    routeBlock(r),
+    notes));
+}
+
+function funnel(q) {
+  const f = q.funnel, p = q.parsed;
+  const parts = [`${f.people} people searched.`];
+  parts.push(p.company
+    ? `The request names ${p.company}, so only the ${f.afterCompanyFilter} people with a link to it stayed in.`
+    : 'No company is named, so nobody was filtered out; everyone is scored.');
+  parts.push(f.sentAll
+    ? `All ${f.sentToRerank} were sent to be reranked.`
+    : `The best ${f.sentToRerank} by keyword score were sent to be reranked.`);
+  const how = q.rerank.source === 'llm' ? ` Reranked by ${q.rerank.model}.` : ' Ranked by keyword score only.';
+  return parts.join(' ') + how;
+}
+
+function show(all, i) {
+  const q = all[i];
+  const panel = document.getElementById('panel');
+  panel.replaceChildren(...[
+    h('h1', { text: q.query }),
+    h('p', { class: 'funnel', text: funnel(q) }),
+    q.rerank.warning ? h('p', { class: 'warn', text: q.rerank.warning }) : null,
+    q.results.length
+      ? h('ol', { class: 'list' }, q.results.map(card))
+      : h('div', { class: 'empty', text: 'No one reached the minimum fit for this request.' }),
+    h('p', { class: 'foot', text: 'Order = 85% fit + 15% strength of the best route. Fit comes from the profile text only; route strength comes from messages, how long they have been connected, and Tom’s contact notes.' }),
+  ].filter(Boolean));
+  document.querySelectorAll('[role="tab"]').forEach((t, n) => t.setAttribute('aria-selected', String(n === i)));
+  history.replaceState(null, '', `#q${i + 1}`);
+  panel.scrollTop = 0; window.scrollTo(0, 0);
+}
+
+function init(all) {
+  const tabs = document.getElementById('tabs');
+  all.forEach((q, i) => {
+    tabs.append(h('button', {
+      role: 'tab', id: `tab${i}`, 'aria-selected': 'false', 'aria-controls': 'panel', tabindex: i === 0 ? '0' : '-1',
+      onclick: () => show(all, i),
+    }, h('span', { class: 'tab-q', text: q.query }), h('span', { class: 'tab-n', text: plural(q.results.length, 'person').replace('persons', 'people') })));
+  });
+  tabs.addEventListener('keydown', (e) => {
+    const cur = [...tabs.children].findIndex((t) => t === document.activeElement);
+    if (cur < 0) return;
+    const next = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? cur + 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? cur - 1 : null;
+    if (next == null) return;
+    e.preventDefault();
+    const t = tabs.children[(next + all.length) % all.length];
+    t.focus(); t.click();
+  });
+  tabs.addEventListener('click', () => [...tabs.children].forEach((t) => t.setAttribute('tabindex', t.getAttribute('aria-selected') === 'true' ? '0' : '-1')));
+  const start = Math.max(0, Math.min(all.length - 1, (parseInt((location.hash.match(/q(\d+)/) || [])[1], 10) || 1) - 1));
+  show(all, start);
+}
+
+fetch('../results.json')
+  .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+  .then(init)
+  .catch((err) => {
+    document.getElementById('panel').replaceChildren(
+      h('h1', { text: 'Results could not be loaded' }),
+      h('div', { class: 'empty' },
+        h('p', { text: `Reading ../results.json failed (${err.message}). Browsers block this when the page is opened as a file.` }),
+        h('p', {}, 'From the project folder run ', h('code', { text: 'python3 -m http.server 8080' }), ' and open ', h('code', { text: 'http://127.0.0.1:8080/ui/' }), '. If results.json is missing, run ', h('code', { text: 'npm run run' }), '.')));
+  });
+</script>
+</body>
+</html>
