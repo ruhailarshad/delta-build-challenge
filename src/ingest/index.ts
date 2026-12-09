@@ -4,7 +4,7 @@ import { OWNERS } from '../types.js';
 import { parseTable } from './csv.js';
 import { buildPeople, type EnrichmentRow, type OwnerInput } from './merge.js';
 
-export const AS_OF = '2026-12-09';
+import { AS_OF } from '../config.js';
 
 function read(path: string): string {
   return readFileSync(path, 'utf8');

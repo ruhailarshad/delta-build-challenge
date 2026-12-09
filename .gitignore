@@ -6,3 +6,4 @@ data/
 *.pdf
 .claude/
 out/
+results.keyword.*

@@ -285,7 +285,19 @@ export function buildPeople(input: BuildInput): BuildResult {
       Object.assign(p, { company: cur.company, title: cur.title, roleSource: 'enrichment' as const });
       if (csv && foldCompany(csv.company) !== foldCompany(cur.company)) {
         bump('csv_enrichment_conflict');
-        p.conflicts.push(`csv "${csv.company} / ${csv.title}" vs enrichment "${cur.company} / ${cur.title}" (enrichment used)`);
+        // Arbitration: the profile's own headline is the tie-breaker. If it names the CSV employer and not the
+        // enrichment one, the enrichment experience list is the odd one out (it is often stale or wrong).
+        const hl = foldCompany(p.headline ?? '');
+        const csvF = foldCompany(csv.company);
+        const enrF = foldCompany(cur.company);
+        const headlineBacksCsv = !!csvF && hl.includes(csvF) && !(enrF && hl.includes(enrF));
+        if (headlineBacksCsv) {
+          Object.assign(p, { company: csv.company, title: csv.title, roleSource: 'csv' as const });
+          bump('conflict_resolved_by_headline_csv');
+        }
+        p.conflicts.push(
+          `csv "${csv.company} / ${csv.title}" vs enrichment "${cur.company} / ${cur.title}" (${headlineBacksCsv ? 'csv used: headline names the csv employer' : 'enrichment used'})`,
+        );
         log.push({ type: 'csv_enrichment_conflict', owner: '', id: p.id, detail: p.conflicts[p.conflicts.length - 1] });
       }
     } else if (csv) {
