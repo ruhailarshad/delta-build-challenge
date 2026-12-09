@@ -72,12 +72,18 @@ async function main() {
   }
   if (tokensIn) console.log(`\nOpenAI tokens this run: ${tokensIn} in / ${tokensOut} out (cached calls cost nothing)`);
 
-  if (!only) {
-    const suffix = noLlm ? '.keyword' : '';
-    writeFileSync(join(root, `results${suffix}.json`), JSON.stringify(all, null, 1));
-    writeFileSync(join(root, `results${suffix}.md`), toMarkdown(all));
-    console.log(`\nWrote results${suffix}.json and results${suffix}.md`);
+  const suffix = noLlm ? '.keyword' : '';
+  const jsonPath = join(root, `results${suffix}.json`);
+  let out = all;
+  if (only) {
+    // --q=N re-runs one request and replaces just its entry, leaving the other five as they were
+    if (!existsSync(jsonPath)) throw new Error(`${jsonPath} missing: run all six once first`);
+    out = JSON.parse(readFileSync(jsonPath, 'utf8')) as QueryResult[];
+    out[Number(only.slice(4)) - 1] = all[0];
   }
+  writeFileSync(jsonPath, JSON.stringify(out, null, 1));
+  writeFileSync(join(root, `results${suffix}.md`), toMarkdown(out));
+  console.log(`\nWrote results${suffix}.json and results${suffix}.md${only ? ` (request ${only.slice(4)} only)` : ''}`);
 }
 
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {

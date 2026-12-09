@@ -76,6 +76,7 @@ export function profileBlob(p: Person): string {
       // same formats the LLM sees on the candidate card, so quoting a card line still verifies
       ...p.experience.map((e) => `${e.title} @ ${e.company} (${e.start ?? '?'} to ${e.end ?? 'now'}) ${e.title} ${e.company} ${e.location ?? ''}`),
       ...p.skills,
+      p.skills.length ? `Skills: ${p.skills.join(', ')}` : '', // same format as the candidate card
       ...p.education,
       p.locationRaw,
     ]
@@ -90,7 +91,7 @@ export function profileBlob(p: Person): string {
  */
 export function evidenceVerified(evidence: string, blob: string): boolean {
   const parts = evidence
-    .split(/[;|…]|\.\.\./)
+    .split(/[;|…]|\.\.\.|\.\s+|\.$/)
     .map((x) => norm(x).replace(/^[\s.,"'-]+|[\s.,"'-]+$/g, ''))
     .filter((x) => x.length >= 3);
   return parts.length > 0 && parts.every((x) => blob.includes(x));

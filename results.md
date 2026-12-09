@@ -114,71 +114,71 @@ _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by g
 _Funnel: 547 people -> 547 after company filter (none named) -> 40 reranked by gpt-4.1-mini (cached)._
 
 **1. Tobias Reinholt**: DevOps Engineer @ Klarvio, Berlin, Germany
-- Fit 90/100 (strong), overall 85. Senior backend engineer with 8 years experience, Python and PostgreSQL skills, located in Berlin, open to new role.
-- Evidence: "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL, a bit of Go. Left Tier Mobility in Oct 2026 and looking for my next role in Berlin."
+- Fit 90/100 (strong), overall 85. Senior backend engineer with 8 years experience, Python, PostgreSQL, explicitly looking for next role.
+- Evidence: "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL. Left Tier Mobility in Oct 2026 and looking for my next role."
 - Best route: **Priya Nair** (solid, 58/100): 11 messages (6 sent / 5 received, two-way) in 1 conversation; last message 114 days ago; LinkedIn connection since 2023-12 (3.0 years)
 - Data note: sources disagree on current role: csv " / Senior Backend Engineer" vs enrichment "Klarvio / DevOps Engineer" (enrichment used)
 
-**2. Paweł Zieliński**: Senior Backend Engineer @ Nuvanta, Berlin, Germany
-- Fit 90/100 (strong), overall 82. Senior backend engineer in Berlin with Python and PostgreSQL skills, currently employed and likely open to new roles.
-- Evidence: "Python and PostgreSQL person. Designing the shipment data platform at Forto."
-- Best route: **Tom Okafor** (light, 34/100): Tom's contact note: "Met at Bits & Pretzels"; 2 messages (2 sent / 0 received, one-way, outgoing only) in 1 conversation; last message 809 days ago
-- Also: Priya Nair (light, 26/100)
-- Data note: sources disagree on current role: csv "Forto / Staff Engineer" vs enrichment "Nuvanta / Senior Backend Engineer" (enrichment used)
+**2. Chiara Benedetti**: DevOps Engineer @ Parloa, Berlin, Germany
+- Fit 85/100 (strong), overall 74. Backend engineer with 6 years Python and Postgres, explicitly #OpenToWork.
+- Evidence: "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS."
+- Best route: **Jonas Weber** (weak, 9/100): 1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation; last message 818 days ago; LinkedIn connection since 2026-07 (0.4 years)
+- Data note: sources disagree on current role: csv "Kenjo / Backend Engineer" vs enrichment "Parloa / DevOps Engineer" (enrichment used)
 
 **3. Ifeoma Adeyemi**: Staff Engineer @ HelloFresh, Berlin, Germany
-- Fit 85/100 (strong), overall 75. Senior backend engineer in Berlin with Python, Django, Postgres skills, open to new opportunities from Q1 2027.
+- Fit 80/100 (strong), overall 71. Senior Software Engineer with Python, Postgres, open to new opportunities from Q1 2027.
 - Evidence: "Backend at Raisin: Python/Django, Postgres, Kafka. Open to new opportunities from Q1 2027."
 - Best route: **Priya Nair** (light, 20/100): 1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation; last message 231 days ago; LinkedIn connection since 2022-05 (4.5 years)
 - Also: Lerato Mokoena (weak, 19/100)
 - Data note: sources disagree on current role: csv "Raisin / Senior Software Engineer" vs enrichment "HelloFresh / Staff Engineer" (enrichment used)
 
-**4. Chiara Benedetti**: DevOps Engineer @ Parloa, Berlin, Germany
-- Fit 85/100 (strong), overall 74. Explicit evidence of 6 years Python and Postgres experience, backend engineer role, open to work in Berlin.
-- Evidence: "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS."
-- Best route: **Jonas Weber** (weak, 9/100): 1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation; last message 818 days ago; LinkedIn connection since 2026-07 (0.4 years)
-- Data note: sources disagree on current role: csv "Kenjo / Backend Engineer" vs enrichment "Parloa / DevOps Engineer" (enrichment used)
+**4. Finn Chadha**: Senior Software Engineer @ Moss, Berlin, Germany
+- Fit 59/100 (partial), overall 61. Senior Software Engineer with Python but no explicit Postgres or openness stated.
+- Evidence: "Senior Software Engineer @ Moss (2023-09 to now); Skills: FastAPI, Python"
+- Concern: No explicit Postgres or openness stated.
+- Best route: **Priya Nair** (strong, 71/100): 14 messages (7 sent / 7 received, two-way) in 1 conversation; last message 97 days ago; LinkedIn connection since 2015-04 (11.6 years)
 
-**5. Bernard Zänker**: Senior Backend Engineer @ Langdock, Berlin, Germany
-- Fit 60/100 (partial), overall 56. Senior backend engineer in Berlin with Python but no explicit Postgres mention or openness to new role.
+**5. Rayan van Embden**: Senior Backend Engineer @ Taxfix, Berlin, Germany
+- Fit 59/100 (partial), overall 57. Senior Backend Engineer with PostgreSQL and Python skills but no explicit openness to new role.
+- Evidence: "Senior Backend Engineer @ Taxfix (2025-04 to now); Skills: PostgreSQL, FastAPI, Go, Java, Django, Node.js"
+- Concern: No explicit openness to new role stated.
+- Best route: **Priya Nair** (solid, 45/100): 4 messages (2 sent / 2 received, two-way) in 1 conversation; last message 840 days ago; LinkedIn connection since 2016-04 (10.7 years)
+- Also: Jonas Weber (weak, 10/100)
+
+**6. Bernard Zänker**: Senior Backend Engineer @ Langdock, Berlin, Germany
+- Fit 59/100 (partial), overall 55. Senior Backend Engineer with Python but no explicit Postgres or openness to new role stated.
 - Evidence: "Senior Backend Engineer @ Langdock (2020-11 to now)"
-- Concern: No explicit Postgres or open to new role stated.
+- Concern: No explicit Postgres or openness to new role stated.
 - Best route: **Jonas Weber** (light, 31/100): 1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation; last message 80 days ago; LinkedIn connection since 2018-10 (8.1 years)
 - Also: Lerato Mokoena (weak, 10/100)
 
-**6. Indrajit Banerjee**: Senior Software Engineer @ Zalando, Berlin, Germany
-- Fit 60/100 (partial), overall 56. Senior software engineer in Berlin with FastAPI but no explicit Python or Postgres mention.
-- Evidence: "Mostly Kotlin and FastAPI these days."
-- Concern: No explicit Python or Postgres skills.
-- Best route: **Priya Nair** (light, 31/100): 3 messages (1 sent / 2 received, two-way) in 1 conversation; last message 317 days ago; LinkedIn connection since 2024-10 (2.1 years)
-- Also: Jonas Weber (weak, 3/100)
-- Data note: sources disagree on current role: csv "Accenture / Data Scientist" vs enrichment "Zalando / Senior Software Engineer" (enrichment used)
+**7. Paweł Zieliński**: Senior Backend Engineer @ Nuvanta, Berlin, Germany
+- Fit 59/100 (partial), overall 55. Senior Backend Engineer with Python and PostgreSQL skills, currently employed but openness not explicitly stated.
+- Evidence: "Python and PostgreSQL person. Designing the shipment data platform at Forto."
+- Concern: Openness to new role not explicitly stated.
+- Best route: **Tom Okafor** (light, 34/100): Tom's contact note: "Met at Bits & Pretzels"; 2 messages (2 sent / 0 received, one-way, outgoing only) in 1 conversation; last message 809 days ago
+- Also: Priya Nair (light, 26/100)
+- Data note: sources disagree on current role: csv "Forto / Staff Engineer" vs enrichment "Nuvanta / Senior Backend Engineer" (enrichment used)
 
-**7. Marie Pruschke**: Staff Engineer @ Nuvanta, Berlin, Germany
-- Fit 60/100 (partial), overall 53. Staff engineer in Berlin with Python skills but no explicit Postgres or senior backend engineer title.
-- Evidence: "I build backend systems and care about clean APIs. Mostly Docker and Java these days."
-- Concern: No explicit Postgres or senior backend engineer title.
-- Best route: **Priya Nair** (weak, 10/100): no messages on record; LinkedIn connection since 2015-03 (11.7 years)
+**8. Jackson Varkey**: Backend Engineer @ Tier Mobility, Berlin, Germany
+- Fit 50/100 (partial), overall 48. Backend Engineer with PostgreSQL but no explicit Python or openness stated.
+- Evidence: "Backend Engineer @ Tier Mobility (2024-01 to now); Skills: Django, Next.js, Java, PostgreSQL"
+- Concern: No explicit Python or openness stated.
+- Best route: **Jonas Weber** (light, 38/100): 4 messages (2 sent / 2 received, two-way) in 1 conversation; last message 647 days ago; LinkedIn connection since 2025-06 (1.5 years)
+- Also: Tom Okafor (weak, 11/100)
 
-**8. Finn Chadha**: Senior Software Engineer @ Moss, Berlin, Germany
-- Fit 50/100 (partial), overall 53. Senior software engineer in Berlin with Python and FastAPI skills but no explicit Postgres mention.
-- Evidence (UNVERIFIED): "Senior Software Engineer @ Moss (2023-09 to now); Skills: FastAPI, Python"
-- Concern: No explicit Postgres skills.
-- Best route: **Priya Nair** (strong, 71/100): 14 messages (7 sent / 7 received, two-way) in 1 conversation; last message 97 days ago; LinkedIn connection since 2015-04 (11.6 years)
+**9. Chaitanya Mukhopadhyay**: Senior Backend Engineer @ Enpal, Frankfurt, Germany
+- Fit 50/100 (partial), overall 46. Senior Backend Engineer with Postgres and Python skills but no explicit openness to new role.
+- Evidence (UNVERIFIED): "Stack: Kubernetes, Rust, PostgreSQL, Redis, FastAPI"
+- Concern: No explicit openness to new role.
+- Best route: **Jonas Weber** (light, 21/100): 1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation; last message 409 days ago; LinkedIn connection since 2018-01 (8.9 years)
+- Also: Lerato Mokoena (weak, 11/100)
 
-**9. Denise Kemp**: Senior Backend Engineer @ Raisin, Berlin, Germany
-- Fit 60/100 (partial), overall 52. Senior backend engineer in Berlin with FastAPI but no explicit Postgres or Python mention.
-- Evidence: "Passionate about scalable architecture, FastAPI and mentoring juniors."
-- Concern: No explicit Python or Postgres skills.
-- Best route: **Priya Nair** (weak, 6/100): no messages on record; LinkedIn connection since 2022-05 (4.6 years)
-
-**10. Fadıla Soylu**: Backend Engineer @ Cargoboard, Berlin, Germany
-- Fit 60/100 (partial), overall 52. Backend engineer in Berlin with Python skills but no explicit Postgres or senior title.
-- Evidence: "I build backend systems and care about clean APIs. Mostly Docker and Python these days."
-- Concern: No explicit Postgres or senior title.
-- Best route: **Priya Nair** (weak, 7/100): no messages on record; LinkedIn connection since 2021-09 (5.3 years)
-- Also: Lerato Mokoena (weak, 4/100)
-- Data note: sources disagree on current role: owners disagree: lerato=Cargoboard (Backend Engineer); priya=SAP (Venture Partner)
+**10. Samaksh Mahajan**: Senior Backend Engineer @ Enpal, Remote
+- Fit 50/100 (partial), overall 44. Senior Backend Engineer with Python but no explicit Postgres or openness to new role, remote location.
+- Evidence: "Senior Backend Engineer @ Enpal (2021-03 to now); Skills: FastAPI, Kotlin, Terraform, Python, Django, React"
+- Concern: No explicit Postgres or openness to new role; remote location.
+- Best route: **Jonas Weber** (weak, 10/100): no messages on record; LinkedIn connection since 2016-10 (10.1 years)
 
 ## 4. Who could introduce me to someone at Zalando working on logistics or supply chain?
 

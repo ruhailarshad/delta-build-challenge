@@ -6,7 +6,7 @@ import { Bm25Index } from '../src/search/bm25.js';
 import { parseQuery } from '../src/search/query.js';
 import { retrieve } from '../src/search/retrieve.js';
 import { evidenceVerified, norm, profileBlob } from '../src/search/text.js';
-import { templateRerank } from '../src/search/rerank.js';
+import { hasAvailabilitySignal, requiresAvailability, templateRerank } from '../src/search/rerank.js';
 import { blendScore } from '../src/search/index.js';
 import type { Route } from '../src/route/score.js';
 
@@ -79,6 +79,11 @@ test('evidenceVerified: exact quotes pass, joined snippets pass, invented text f
   assert.ok(evidenceVerified('Fractional CFO for startups; Ran 12 financing rounds for German GmbHs', blob));
   assert.ok(evidenceVerified('Chief of Staff @ Delivery Hero (2020-01 to now)', blob));
   assert.ok(!evidenceVerified('Raised a 10m Series A for a climate startup', blob));
+  // the model may skip words inside a sentence; each exact sentence piece still has to exist
+  const t = person({ id: 't', name: 'T', about: 'Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL, a bit of Go. Left Tier Mobility in Oct 2026 and looking for my next role in Berlin.', skills: ['FastAPI', 'Python'] });
+  assert.ok(evidenceVerified('Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL. Left Tier Mobility in Oct 2026 and looking for my next role.', profileBlob(t)));
+  assert.ok(evidenceVerified('Skills: FastAPI, Python', profileBlob(t)));
+  assert.ok(!evidenceVerified('Senior backend engineer (8 yrs). Has raised a Series B.', profileBlob(t)));
   assert.ok(!evidenceVerified('', blob));
   assert.equal(norm('  “Hi”  there '), '"hi" there');
 });
@@ -89,6 +94,18 @@ test('templateRerank (no-LLM fallback) never invents claims: reason quotes the p
   const out = templateRerank(r.candidates, 'no key');
   assert.equal(out.items[0].source, 'template');
   assert.match(out.items[0].reason, /Angel investor/);
+});
+
+test('availability guardrail: only requests about openness trigger it, and only explicit wording counts', () => {
+  assert.ok(requiresAvailability('Senior backend engineers with Python and Postgres who might be open to a new role'));
+  assert.ok(!requiresAvailability('Angel investors in Berlin who have backed B2B SaaS at pre-seed'));
+  const blob = (s: string) => s.toLowerCase();
+  assert.ok(hasAvailabilitySignal(blob('#OpenToWork Backend engineer, 6 years Python')));
+  assert.ok(hasAvailabilitySignal(blob('Left Tier Mobility in Oct 2026 and looking for my next role in Berlin')));
+  assert.ok(hasAvailabilitySignal(blob('Open to new opportunities from Q1 2027.')));
+  // fitting the skills and being employed is not openness
+  assert.ok(!hasAvailabilitySignal(blob('Python and PostgreSQL person. Designing the shipment data platform at Forto.')));
+  assert.ok(!hasAvailabilitySignal(blob('Senior Backend Engineer @ Langdock (2020-11 to now)')));
 });
 
 test('blendScore: a group member does not outrank a better-fitting stranger just by being reachable', () => {

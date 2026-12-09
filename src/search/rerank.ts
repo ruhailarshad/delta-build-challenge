@@ -39,7 +39,9 @@ Rules:
 - Every hard requirement in the request (place, seniority, sector, stage, time window, company, skills) must be evidenced in the text. Missing evidence lowers the score. Never assume.
 - Profiles can contradict themselves (headline/about versus the experience list, or the CSV role versus the enrichment role). Trust explicit statements in headline and about for expertise, say what conflicts in "concerns", and do not invent.
 - Generic boilerplate about ("Passionate about scalable architecture ...") is weak evidence of seniority or advice-giving.
-- "evidence" must be a short snippet (max 20 words) copied EXACTLY from the candidate's profile text. If nothing supports the fit, use an empty string.
+- Availability or intent requirements (open to a new role, looking for work, available) need explicit wording in the profile, for example "#OpenToWork", "looking for my next role", "open to new opportunities", or "left X in <month>". Being currently employed, or fitting the skills, is NOT evidence of openness. If the request has such a requirement and the profile has no explicit wording, the fit is at most 59 and "concerns" must say the openness is not stated.
+- Every claim in "reason" must be stated in the profile text. Never write "likely", "probably" or "may be" as if it were evidence.
+- "evidence" must support the specific claim in "reason". It must be a short snippet (max 20 words) copied EXACTLY from the candidate's profile text. If nothing supports the fit, use an empty string.
 - "reason": max 35 words, specific, plain language, no hype. Say why this person fits, or why not.
 - "concerns": max 20 words, or an empty string.
 - Return one entry for every candidate id.`;
@@ -93,6 +95,20 @@ export function card(i: number, c: Candidate, companyName: string | null): strin
   if (companyName && c.company) lines.push(`${companyName}: ${c.company === 'current' ? 'works there now' : 'worked there in the past'}`);
   return lines.join('\n');
 }
+
+/** Does the request ask for availability or intent (e.g. "might be open to a new role")? */
+export function requiresAvailability(request: string): boolean {
+  return /\b(open to|looking for (a |my )?(new |next )?(role|job|work|position)|available|job[- ]?seek|on the market)\b/i.test(request);
+}
+
+/** Does the profile explicitly say the person is open to, or looking for, a new role? */
+export function hasAvailabilitySignal(blob: string): boolean {
+  return /open ?to ?work|open to (a |new |another |opportunit|offers|roles?|work)|looking for (my |a )?(next|new)|(seeking|exploring) (a |my )?(new|next)|available (from|for|now)|laid off|made redundant|winding down|left [^.|]{0,60} in (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* 20\d\d/i.test(
+    blob,
+  );
+}
+
+const NOT_STATED = 'Openness to a new role is not stated in the profile.';
 
 function key(model: string, system: string, user: string): string {
   return createHash('sha256').update(`${model}\n${system}\n${user}`).digest('hex').slice(0, 32);
@@ -171,6 +187,7 @@ export async function llmRerank(
 
   // --- guardrails: every candidate answered once, scores clamped, evidence must exist in the profile
   const byIdx = new Map(body.results.map((r) => [r.id, r]));
+  const needsAvailability = requiresAvailability(request);
   const items: RerankItem[] = candidates.map((c, i) => {
     const r = byIdx.get(i);
     if (!r) return { ...templateRerank([c], null).items[0], fit: 0, reason: 'Not scored by the model.', verified: false };
@@ -178,7 +195,13 @@ export async function llmRerank(
     const ev = (r.evidence ?? '').trim();
     const verified = ev.length === 0 ? fit < 30 : evidenceVerified(ev, profileBlob(c.person));
     if (!verified) fit = Math.min(fit, 50); // a fit claim without checkable evidence cannot rank high
-    return { id: c.person.id, fit, match: r.match, reason: r.reason, evidence: r.evidence, concerns: r.concerns, verified, source: 'llm' as const };
+    // Backstop for the prompt rule: a request about availability cannot score above 59 without explicit wording.
+    let concerns = r.concerns;
+    if (needsAvailability && !hasAvailabilitySignal(profileBlob(c.person)) && fit > 59) {
+      fit = 59;
+      if (!/\bopen|availab|looking/i.test(concerns)) concerns = [concerns, NOT_STATED].filter(Boolean).join(' ');
+    }
+    return { id: c.person.id, fit, match: fit < 60 && r.match === 'strong' ? 'partial' : r.match, reason: r.reason, evidence: r.evidence, concerns, verified, source: 'llm' as const };
   });
   return { items, model: RERANK_MODEL, cached, usage, warning: null };
 }

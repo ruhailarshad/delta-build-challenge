@@ -775,8 +775,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 4462,
-    "completion": 2370
+    "prompt": 4609,
+    "completion": 2114
    },
    "warning": null
   },
@@ -792,8 +792,8 @@
     "location": "Berlin, Germany",
     "fit": 90,
     "match": "strong",
-    "reason": "Senior backend engineer with 8 years experience, Python and PostgreSQL skills, located in Berlin, open to new role.",
-    "evidence": "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL, a bit of Go. Left Tier Mobility in Oct 2026 and looking for my next role in Berlin.",
+    "reason": "Senior backend engineer with 8 years experience, Python, PostgreSQL, explicitly looking for next role.",
+    "evidence": "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL. Left Tier Mobility in Oct 2026 and looking for my next role.",
     "evidenceVerified": true,
     "concerns": "",
     "finalScore": 85,
@@ -822,59 +822,41 @@
    },
    {
     "rank": 2,
-    "id": "linkedin.com/in/pawel-zieliński",
-    "name": "Paweł Zieliński",
-    "linkedin": "https://www.linkedin.com/in/pawel-zieliński",
+    "id": "linkedin.com/in/chiara-benedetti",
+    "name": "Chiara Benedetti",
+    "linkedin": "https://www.linkedin.com/in/chiara-benedetti",
     "isGroupMember": false,
-    "role": "Senior Backend Engineer @ Nuvanta",
-    "headline": "Staff Engineer",
+    "role": "DevOps Engineer @ Parloa",
+    "headline": "Backend Engineer | #OpenToWork",
     "location": "Berlin, Germany",
-    "fit": 90,
+    "fit": 85,
     "match": "strong",
-    "reason": "Senior backend engineer in Berlin with Python and PostgreSQL skills, currently employed and likely open to new roles.",
-    "evidence": "Python and PostgreSQL person. Designing the shipment data platform at Forto.",
+    "reason": "Backend engineer with 6 years Python and Postgres, explicitly #OpenToWork.",
+    "evidence": "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 82,
+    "finalScore": 74,
     "bestRoute": {
-     "owner": "tom",
-     "ownerName": "Tom Okafor",
-     "score": 34,
-     "strength": "light",
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 9,
+     "strength": "weak",
      "signals": [
-      "Tom's contact note: \"Met at Bits & Pretzels\"",
-      "2 messages (2 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 809 days ago",
-      "LinkedIn connection since 2014-04 (12.7 years)"
+      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
+      "last message 818 days ago",
+      "LinkedIn connection since 2026-07 (0.4 years)"
      ],
      "breakdown": {
-      "volume": 14,
+      "volume": 9,
       "balance": 0,
       "recency": 0,
-      "tenure": 10,
-      "personal": 10
-     }
-    },
-    "runnerUp": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 26,
-     "strength": "light",
-     "signals": [
-      "3 messages (0 sent / 3 received, one-way, incoming only) in 1 conversation",
-      "last message 165 days ago",
-      "LinkedIn connection since 2026-09 (0.3 years)"
-     ],
-     "breakdown": {
-      "volume": 18,
-      "balance": 0,
-      "recency": 8,
       "tenure": 0,
       "personal": 0
      }
     },
+    "runnerUp": null,
     "dataNotes": [
-     "sources disagree on current role: csv \"Forto / Staff Engineer\" vs enrichment \"Nuvanta / Senior Backend Engineer\" (enrichment used)"
+     "sources disagree on current role: csv \"Kenjo / Backend Engineer\" vs enrichment \"Parloa / DevOps Engineer\" (enrichment used)"
     ]
    },
    {
@@ -886,13 +868,13 @@
     "role": "Staff Engineer @ HelloFresh",
     "headline": "Senior Software Engineer",
     "location": "Berlin, Germany",
-    "fit": 85,
+    "fit": 80,
     "match": "strong",
-    "reason": "Senior backend engineer in Berlin with Python, Django, Postgres skills, open to new opportunities from Q1 2027.",
+    "reason": "Senior Software Engineer with Python, Postgres, open to new opportunities from Q1 2027.",
     "evidence": "Backend at Raisin: Python/Django, Postgres, Kafka. Open to new opportunities from Q1 2027.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 75,
+    "finalScore": 71,
     "bestRoute": {
      "owner": "priya",
      "ownerName": "Priya Nair",
@@ -935,45 +917,96 @@
    },
    {
     "rank": 4,
-    "id": "linkedin.com/in/chiara-benedetti",
-    "name": "Chiara Benedetti",
-    "linkedin": "https://www.linkedin.com/in/chiara-benedetti",
+    "id": "linkedin.com/in/finn-chadha",
+    "name": "Finn Chadha",
+    "linkedin": "https://www.linkedin.com/in/finn-chadha",
     "isGroupMember": false,
-    "role": "DevOps Engineer @ Parloa",
-    "headline": "Backend Engineer | #OpenToWork",
+    "role": "Senior Software Engineer @ Moss",
+    "headline": "Senior Software Engineer | Python | Berlin",
     "location": "Berlin, Germany",
-    "fit": 85,
-    "match": "strong",
-    "reason": "Explicit evidence of 6 years Python and Postgres experience, backend engineer role, open to work in Berlin.",
-    "evidence": "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS.",
+    "fit": 59,
+    "match": "partial",
+    "reason": "Senior Software Engineer with Python but no explicit Postgres or openness stated.",
+    "evidence": "Senior Software Engineer @ Moss (2023-09 to now); Skills: FastAPI, Python",
     "evidenceVerified": true,
-    "concerns": "",
-    "finalScore": 74,
+    "concerns": "No explicit Postgres or openness stated.",
+    "finalScore": 61,
     "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 9,
-     "strength": "weak",
+     "owner": "priya",
+     "ownerName": "Priya Nair",
+     "score": 71,
+     "strength": "strong",
      "signals": [
-      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
-      "last message 818 days ago",
-      "LinkedIn connection since 2026-07 (0.4 years)"
+      "14 messages (7 sent / 7 received, two-way) in 1 conversation",
+      "last message 97 days ago",
+      "LinkedIn connection since 2015-04 (11.6 years)"
      ],
      "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 0,
+      "volume": 34,
+      "balance": 15,
+      "recency": 11,
+      "tenure": 10,
       "personal": 0
      }
     },
     "runnerUp": null,
-    "dataNotes": [
-     "sources disagree on current role: csv \"Kenjo / Backend Engineer\" vs enrichment \"Parloa / DevOps Engineer\" (enrichment used)"
-    ]
+    "dataNotes": []
    },
    {
     "rank": 5,
+    "id": "linkedin.com/in/rayan-van-embden-37",
+    "name": "Rayan van Embden",
+    "linkedin": "https://www.linkedin.com/in/rayan-van-embden-37",
+    "isGroupMember": false,
+    "role": "Senior Backend Engineer @ Taxfix",
+    "headline": "Senior Backend Engineer at Taxfix",
+    "location": "Berlin, Germany",
+    "fit": 59,
+    "match": "partial",
+    "reason": "Senior Backend Engineer with PostgreSQL and Python skills but no explicit openness to new role.",
+    "evidence": "Senior Backend Engineer @ Taxfix (2025-04 to now); Skills: PostgreSQL, FastAPI, Go, Java, Django, Node.js",
+    "evidenceVerified": true,
+    "concerns": "No explicit openness to new role stated.",
+    "finalScore": 57,
+    "bestRoute": {
+     "owner": "priya",
+     "ownerName": "Priya Nair",
+     "score": 45,
+     "strength": "solid",
+     "signals": [
+      "4 messages (2 sent / 2 received, two-way) in 1 conversation",
+      "last message 840 days ago",
+      "LinkedIn connection since 2016-04 (10.7 years)"
+     ],
+     "breakdown": {
+      "volume": 20,
+      "balance": 15,
+      "recency": 0,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "runnerUp": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 10,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2016-04 (10.6 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "dataNotes": []
+   },
+   {
+    "rank": 6,
     "id": "linkedin.com/in/bernard-zaenker",
     "name": "Bernard Zänker",
     "linkedin": "https://www.linkedin.com/in/bernard-zaenker",
@@ -981,13 +1014,13 @@
     "role": "Senior Backend Engineer @ Langdock",
     "headline": "Senior Backend Engineer at Langdock",
     "location": "Berlin, Germany",
-    "fit": 60,
+    "fit": 59,
     "match": "partial",
-    "reason": "Senior backend engineer in Berlin with Python but no explicit Postgres mention or openness to new role.",
+    "reason": "Senior Backend Engineer with Python but no explicit Postgres or openness to new role stated.",
     "evidence": "Senior Backend Engineer @ Langdock (2020-11 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit Postgres or open to new role stated.",
-    "finalScore": 56,
+    "concerns": "No explicit Postgres or openness to new role stated.",
+    "finalScore": 55,
     "bestRoute": {
      "owner": "jonas",
      "ownerName": "Jonas Weber",
@@ -1026,222 +1059,205 @@
     "dataNotes": []
    },
    {
-    "rank": 6,
-    "id": "linkedin.com/in/indrajit-banerjee-k628g71",
-    "name": "Indrajit Banerjee",
-    "linkedin": "https://www.linkedin.com/in/indrajit-banerjee-k628g71",
+    "rank": 7,
+    "id": "linkedin.com/in/pawel-zieliński",
+    "name": "Paweł Zieliński",
+    "linkedin": "https://www.linkedin.com/in/pawel-zieliński",
     "isGroupMember": false,
-    "role": "Senior Software Engineer @ Zalando",
-    "headline": "Senior Software Engineer at Zalando",
+    "role": "Senior Backend Engineer @ Nuvanta",
+    "headline": "Staff Engineer",
     "location": "Berlin, Germany",
-    "fit": 60,
+    "fit": 59,
     "match": "partial",
-    "reason": "Senior software engineer in Berlin with FastAPI but no explicit Python or Postgres mention.",
-    "evidence": "Mostly Kotlin and FastAPI these days.",
+    "reason": "Senior Backend Engineer with Python and PostgreSQL skills, currently employed but openness not explicitly stated.",
+    "evidence": "Python and PostgreSQL person. Designing the shipment data platform at Forto.",
     "evidenceVerified": true,
-    "concerns": "No explicit Python or Postgres skills.",
-    "finalScore": 56,
+    "concerns": "Openness to new role not explicitly stated.",
+    "finalScore": 55,
     "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 31,
+     "owner": "tom",
+     "ownerName": "Tom Okafor",
+     "score": 34,
      "strength": "light",
      "signals": [
-      "3 messages (1 sent / 2 received, two-way) in 1 conversation",
-      "last message 317 days ago",
-      "LinkedIn connection since 2024-10 (2.1 years)"
+      "Tom's contact note: \"Met at Bits & Pretzels\"",
+      "2 messages (2 sent / 0 received, one-way, outgoing only) in 1 conversation",
+      "last message 809 days ago",
+      "LinkedIn connection since 2014-04 (12.7 years)"
      ],
      "breakdown": {
-      "volume": 18,
-      "balance": 8,
-      "recency": 3,
-      "tenure": 3,
-      "personal": 0
+      "volume": 14,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 10,
+      "personal": 10
      }
     },
     "runnerUp": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 3,
-     "strength": "weak",
+     "owner": "priya",
+     "ownerName": "Priya Nair",
+     "score": 26,
+     "strength": "light",
      "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2024-06 (2.4 years)"
+      "3 messages (0 sent / 3 received, one-way, incoming only) in 1 conversation",
+      "last message 165 days ago",
+      "LinkedIn connection since 2026-09 (0.3 years)"
      ],
      "breakdown": {
-      "volume": 0,
+      "volume": 18,
       "balance": 0,
-      "recency": 0,
-      "tenure": 3,
+      "recency": 8,
+      "tenure": 0,
       "personal": 0
      }
     },
     "dataNotes": [
-     "sources disagree on current role: csv \"Accenture / Data Scientist\" vs enrichment \"Zalando / Senior Software Engineer\" (enrichment used)"
+     "sources disagree on current role: csv \"Forto / Staff Engineer\" vs enrichment \"Nuvanta / Senior Backend Engineer\" (enrichment used)"
     ]
    },
    {
-    "rank": 7,
-    "id": "linkedin.com/in/marie-pruschke-f771e38",
-    "name": "Marie Pruschke",
-    "linkedin": "https://www.linkedin.com/in/marie-pruschke-f771e38",
+    "rank": 8,
+    "id": "linkedin.com/in/jackson-varkey",
+    "name": "Jackson Varkey",
+    "linkedin": "https://www.linkedin.com/in/jackson-varkey",
     "isGroupMember": false,
-    "role": "Staff Engineer @ Nuvanta",
-    "headline": "Staff Engineer",
+    "role": "Backend Engineer @ Tier Mobility",
+    "headline": "Backend Engineer | Java | DACH",
     "location": "Berlin, Germany",
-    "fit": 60,
+    "fit": 50,
     "match": "partial",
-    "reason": "Staff engineer in Berlin with Python skills but no explicit Postgres or senior backend engineer title.",
-    "evidence": "I build backend systems and care about clean APIs. Mostly Docker and Java these days.",
+    "reason": "Backend Engineer with PostgreSQL but no explicit Python or openness stated.",
+    "evidence": "Backend Engineer @ Tier Mobility (2024-01 to now); Skills: Django, Next.js, Java, PostgreSQL",
     "evidenceVerified": true,
-    "concerns": "No explicit Postgres or senior backend engineer title.",
-    "finalScore": 53,
+    "concerns": "No explicit Python or openness stated.",
+    "finalScore": 48,
     "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 10,
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 38,
+     "strength": "light",
+     "signals": [
+      "4 messages (2 sent / 2 received, two-way) in 1 conversation",
+      "last message 647 days ago",
+      "LinkedIn connection since 2025-06 (1.5 years)"
+     ],
+     "breakdown": {
+      "volume": 20,
+      "balance": 15,
+      "recency": 0,
+      "tenure": 2,
+      "personal": 0
+     }
+    },
+    "runnerUp": {
+     "owner": "tom",
+     "ownerName": "Tom Okafor",
+     "score": 11,
      "strength": "weak",
      "signals": [
+      "saved in Tom's phone contacts",
       "no messages on record",
-      "LinkedIn connection since 2015-03 (11.7 years)"
+      "LinkedIn connection since 2024-11 (2.1 years)"
      ],
      "breakdown": {
       "volume": 0,
       "balance": 0,
       "recency": 0,
-      "tenure": 10,
-      "personal": 0
+      "tenure": 3,
+      "personal": 8
      }
     },
-    "runnerUp": null,
-    "dataNotes": []
-   },
-   {
-    "rank": 8,
-    "id": "linkedin.com/in/finn-chadha",
-    "name": "Finn Chadha",
-    "linkedin": "https://www.linkedin.com/in/finn-chadha",
-    "isGroupMember": false,
-    "role": "Senior Software Engineer @ Moss",
-    "headline": "Senior Software Engineer | Python | Berlin",
-    "location": "Berlin, Germany",
-    "fit": 50,
-    "match": "partial",
-    "reason": "Senior software engineer in Berlin with Python and FastAPI skills but no explicit Postgres mention.",
-    "evidence": "Senior Software Engineer @ Moss (2023-09 to now); Skills: FastAPI, Python",
-    "evidenceVerified": false,
-    "concerns": "No explicit Postgres skills.",
-    "finalScore": 53,
-    "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 71,
-     "strength": "strong",
-     "signals": [
-      "14 messages (7 sent / 7 received, two-way) in 1 conversation",
-      "last message 97 days ago",
-      "LinkedIn connection since 2015-04 (11.6 years)"
-     ],
-     "breakdown": {
-      "volume": 34,
-      "balance": 15,
-      "recency": 11,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
     "dataNotes": []
    },
    {
     "rank": 9,
-    "id": "linkedin.com/in/denise-kemp-f875a40",
-    "name": "Denise Kemp",
-    "linkedin": "https://www.linkedin.com/in/denise-kemp-f875a40",
+    "id": "linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
+    "name": "Chaitanya Mukhopadhyay",
+    "linkedin": "https://www.linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
     "isGroupMember": false,
-    "role": "Senior Backend Engineer @ Raisin",
-    "headline": "Senior Backend Engineer at Raisin",
-    "location": "Berlin, Germany",
-    "fit": 60,
+    "role": "Senior Backend Engineer @ Enpal",
+    "headline": "Senior Backend Engineer at Enpal",
+    "location": "Frankfurt, Germany",
+    "fit": 50,
     "match": "partial",
-    "reason": "Senior backend engineer in Berlin with FastAPI but no explicit Postgres or Python mention.",
-    "evidence": "Passionate about scalable architecture, FastAPI and mentoring juniors.",
-    "evidenceVerified": true,
-    "concerns": "No explicit Python or Postgres skills.",
-    "finalScore": 52,
+    "reason": "Senior Backend Engineer with Postgres and Python skills but no explicit openness to new role.",
+    "evidence": "Stack: Kubernetes, Rust, PostgreSQL, Redis, FastAPI",
+    "evidenceVerified": false,
+    "concerns": "No explicit openness to new role.",
+    "finalScore": 46,
     "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 6,
-     "strength": "weak",
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 21,
+     "strength": "light",
      "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2022-05 (4.6 years)"
+      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
+      "last message 409 days ago",
+      "LinkedIn connection since 2018-01 (8.9 years)"
      ],
      "breakdown": {
-      "volume": 0,
+      "volume": 9,
       "balance": 0,
-      "recency": 0,
-      "tenure": 6,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
-    "dataNotes": []
-   },
-   {
-    "rank": 10,
-    "id": "linkedin.com/in/fadila-soylu-f948d96",
-    "name": "Fadıla Soylu",
-    "linkedin": "https://www.linkedin.com/in/fadila-soylu-f948d96",
-    "isGroupMember": false,
-    "role": "Backend Engineer @ Cargoboard",
-    "headline": "Backend Engineer @ Cargoboard",
-    "location": "Berlin, Germany",
-    "fit": 60,
-    "match": "partial",
-    "reason": "Backend engineer in Berlin with Python skills but no explicit Postgres or senior title.",
-    "evidence": "I build backend systems and care about clean APIs. Mostly Docker and Python these days.",
-    "evidenceVerified": true,
-    "concerns": "No explicit Postgres or senior title.",
-    "finalScore": 52,
-    "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 7,
-     "strength": "weak",
-     "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2021-09 (5.3 years)"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 7,
+      "recency": 2,
+      "tenure": 10,
       "personal": 0
      }
     },
     "runnerUp": {
      "owner": "lerato",
      "ownerName": "Lerato Mokoena",
-     "score": 4,
+     "score": 11,
+     "strength": "weak",
+     "signals": [
+      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
+      "last message 563 days ago",
+      "LinkedIn connection since 2026-02 (0.8 years)"
+     ],
+     "breakdown": {
+      "volume": 9,
+      "balance": 0,
+      "recency": 1,
+      "tenure": 1,
+      "personal": 0
+     }
+    },
+    "dataNotes": []
+   },
+   {
+    "rank": 10,
+    "id": "linkedin.com/in/samaksh-mahajan",
+    "name": "Samaksh Mahajan",
+    "linkedin": "https://www.linkedin.com/in/samaksh-mahajan",
+    "isGroupMember": false,
+    "role": "Senior Backend Engineer @ Enpal",
+    "headline": "Senior Backend Engineer at Enpal",
+    "location": "Remote",
+    "fit": 50,
+    "match": "partial",
+    "reason": "Senior Backend Engineer with Python but no explicit Postgres or openness to new role, remote location.",
+    "evidence": "Senior Backend Engineer @ Enpal (2021-03 to now); Skills: FastAPI, Kotlin, Terraform, Python, Django, React",
+    "evidenceVerified": true,
+    "concerns": "No explicit Postgres or openness to new role; remote location.",
+    "finalScore": 44,
+    "bestRoute": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 10,
      "strength": "weak",
      "signals": [
       "no messages on record",
-      "LinkedIn connection since 2023-07 (3.4 years)"
+      "LinkedIn connection since 2016-10 (10.1 years)"
      ],
      "breakdown": {
       "volume": 0,
       "balance": 0,
       "recency": 0,
-      "tenure": 4,
+      "tenure": 10,
       "personal": 0
      }
     },
-    "dataNotes": [
-     "sources disagree on current role: owners disagree: lerato=Cargoboard (Backend Engineer); priya=SAP (Venture Partner)"
-    ]
+    "runnerUp": null,
+    "dataNotes": []
    }
   ]
  },
