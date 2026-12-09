@@ -35,8 +35,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 4813,
-    "completion": 2467
+    "prompt": 4960,
+    "completion": 2777
    },
    "warning": null
   },
@@ -52,8 +52,8 @@
     "location": "Berlin, Germany",
     "fit": 100,
     "match": "strong",
-    "reason": "Angel investor in Berlin with explicit evidence of backing 40+ pre-seed B2B SaaS startups, writing €25-50k first cheques mostly in Berlin.",
-    "evidence": "Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.)",
+    "reason": "Angel investor in Berlin with 40+ pre-seed/seed B2B SaaS investments, writes €25-50k first cheques at pre-seed.",
+    "evidence": "Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.) Since then I write €25-50k first cheques into B2B SaaS teams at pre-seed, mostly in Berlin.",
     "evidenceVerified": true,
     "concerns": "",
     "finalScore": 95,
@@ -106,13 +106,13 @@
     "role": "CEO & Co-Founder @ Quillbase",
     "headline": "CEO @ Quillbase | Business Angel | Berlin",
     "location": "Berlin Metropolitan Area",
-    "fit": 85,
+    "fit": 95,
     "match": "strong",
     "reason": "Based in Berlin, backs pre-seed B2B SaaS founders often as first cheque, member of Atlantic Labs angel syndicate.",
     "evidence": "I also back pre-seed founders building B2B SaaS, often as the first cheque. Member of Atlantic Labs angel syndicate.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 81,
+    "finalScore": 89,
     "bestRoute": {
      "owner": "lerato",
      "ownerName": "Lerato Mokoena",
@@ -163,11 +163,11 @@
     "headline": "VP Operations @ Personio",
     "location": "Berlin, Germany",
     "fit": 70,
-    "match": "strong",
-    "reason": "Berlin-based angel investing in early B2B software companies at pre-seed and seed stages, with 15 investments so far.",
-    "evidence": "On the side I angel invest in early B2B software companies (pre-seed and seed), around 15 investments so far",
+    "match": "partial",
+    "reason": "Based in Berlin, angel invests in early B2B software companies at pre-seed and seed, about 15 investments.",
+    "evidence": "On the side I angel invest in early B2B software companies (pre-seed and seed), around 15 investments so far.",
     "evidenceVerified": true,
-    "concerns": "",
+    "concerns": "No explicit mention of SaaS or first cheque size.",
     "finalScore": 63,
     "bestRoute": {
      "owner": "lerato",
@@ -203,10 +203,10 @@
     "location": "Berlin, Germany",
     "fit": 60,
     "match": "partial",
-    "reason": "Invests in pre-seed and seed startups in Berlin but no explicit mention of B2B SaaS or angel investing.",
+    "reason": "Invests in pre-seed and seed technical founders in Berlin but no explicit mention of B2B SaaS or angel investing.",
     "evidence": "I invest in technical founders at pre-seed and seed.",
     "evidenceVerified": true,
-    "concerns": "No explicit B2B SaaS or angel investor mention",
+    "concerns": "No explicit mention of B2B SaaS or angel investing.",
     "finalScore": 59,
     "bestRoute": {
      "owner": "jonas",
@@ -238,10 +238,10 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Berlin-based business angel with B2B SaaS experience but no explicit mention of pre-seed investing.",
-    "evidence": "Business Angel; Skills: B2B SaaS",
-    "evidenceVerified": false,
-    "concerns": "No explicit pre-seed investing evidence",
+    "reason": "Business angel in Berlin with B2B SaaS and startups experience but no explicit pre-seed or cheque info.",
+    "evidence": "Business Angel. Skills: Fintech, Due Diligence, B2B SaaS, Startups, Venture Capital.",
+    "evidenceVerified": true,
+    "concerns": "No explicit pre-seed or angel cheque details.",
     "finalScore": 29,
     "bestRoute": {
      "owner": "jonas",
@@ -302,8 +302,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 4188,
-    "completion": 2126
+    "prompt": 4335,
+    "completion": 2489
    },
    "warning": null
   },
@@ -319,7 +319,7 @@
     "location": "Munich, Germany",
     "fit": 95,
     "match": "strong",
-    "reason": "Explicitly grew DACH sales team from 3 to 40 at Personio and advises seed to Series A companies on sales teams.",
+    "reason": "Ex-Head of Sales DACH at Personio grew the team from 3 to 40 and now advises seed to Series A companies on sales teams.",
     "evidence": "Ex-Head of Sales DACH at Personio (grew the team from 3 to 40). Now advising seed to Series A companies on their first sales team.",
     "evidenceVerified": true,
     "concerns": "",
@@ -415,10 +415,10 @@
     "location": "Munich, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Regional Director Sales DACH but no explicit evidence of scaling team from zero to 20+ people.",
+    "reason": "Regional Director Sales DACH but no evidence of scaling a sales team from zero to 20+ people.",
     "evidence": "Regional Director Sales DACH",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling from zero to 20+.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people.",
     "finalScore": 30,
     "bestRoute": {
      "owner": "priya",
@@ -454,10 +454,10 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales at Sennder but no explicit evidence of scaling team from zero to 20+ people in DACH.",
+    "reason": "Head of Sales at Sennder but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ Sennder (2021-12 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 29,
     "bestRoute": {
      "owner": "lerato",
@@ -493,10 +493,10 @@
     "location": "Hamburg, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
+    "reason": "Head of Sales at Fieldsense but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ Fieldsense (2023-07 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 29,
     "bestRoute": {
      "owner": "jonas",
@@ -548,10 +548,10 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
+    "reason": "Head of Sales at HelloFresh but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ HelloFresh (2024-07 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 29,
     "bestRoute": {
      "owner": "lerato",
@@ -576,6 +576,45 @@
    },
    {
     "rank": 7,
+    "id": "linkedin.com/in/marcus-whitfield-52",
+    "name": "Marcus Whitfield",
+    "linkedin": "https://www.linkedin.com/in/marcus-whitfield-52",
+    "isGroupMember": false,
+    "role": "Business Development @ Knowunity",
+    "headline": "Head of Sales North America",
+    "location": "New York, United States",
+    "fit": 30,
+    "match": "partial",
+    "reason": "Scaled US ad sales team from 5 to 60 but no evidence of DACH region or scaling from zero in DACH.",
+    "evidence": "Scaled the US ad sales team from 5 to 60.",
+    "evidenceVerified": true,
+    "concerns": "No evidence of DACH region or scaling from zero in DACH.",
+    "finalScore": 28,
+    "bestRoute": {
+     "owner": "lerato",
+     "ownerName": "Lerato Mokoena",
+     "score": 19,
+     "strength": "weak",
+     "signals": [
+      "1 message (1 sent / 0 received, one-way, outgoing only) in 1 conversation",
+      "last message 291 days ago",
+      "LinkedIn connection since 2022-01 (4.9 years)"
+     ],
+     "breakdown": {
+      "volume": 9,
+      "balance": 0,
+      "recency": 4,
+      "tenure": 6,
+      "personal": 0
+     }
+    },
+    "runnerUp": null,
+    "dataNotes": [
+     "sources disagree on current role: csv \"Spotify / Head of Sales\" vs enrichment \"Knowunity / Business Development\" (enrichment used)"
+    ]
+   },
+   {
+    "rank": 8,
     "id": "linkedin.com/in/sophie-oliver-24",
     "name": "Sophie Oliver",
     "linkedin": "https://www.linkedin.com/in/sophie-oliver-24",
@@ -585,10 +624,10 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
+    "reason": "Head of Sales at Brightloop but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ Brightloop (2019-11 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 28,
     "bestRoute": {
      "owner": "lerato",
@@ -629,7 +668,7 @@
     "dataNotes": []
    },
    {
-    "rank": 8,
+    "rank": 9,
     "id": "linkedin.com/in/christopher-jackson",
     "name": "Christopher Jackson",
     "linkedin": "https://www.linkedin.com/in/christopher-jackson",
@@ -639,10 +678,10 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
+    "reason": "Head of Sales at Kenjo but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ Kenjo (2022-08 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 28,
     "bestRoute": {
      "owner": "tom",
@@ -666,7 +705,7 @@
     "dataNotes": []
    },
    {
-    "rank": 9,
+    "rank": 10,
     "id": "linkedin.com/in/pastora-cardenas-34",
     "name": "Pastora Cárdenas",
     "linkedin": "https://www.linkedin.com/in/pastora-cardenas-34",
@@ -676,10 +715,10 @@
     "location": "Frankfurt, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
+    "reason": "Head of Sales at Payfit but no evidence of scaling a sales team from zero to 20+ people in DACH.",
     "evidence": "Head of Sales @ Payfit (2023-08 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
+    "concerns": "No evidence of scaling a sales team from zero to 20+ people in DACH.",
     "finalScore": 28,
     "bestRoute": {
      "owner": "jonas",
@@ -696,43 +735,6 @@
       "balance": 0,
       "recency": 1,
       "tenure": 7,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
-    "dataNotes": []
-   },
-   {
-    "rank": 10,
-    "id": "linkedin.com/in/vito-tiepolo-c408e10",
-    "name": "Vito Tiepolo",
-    "linkedin": "https://www.linkedin.com/in/vito-tiepolo-c408e10",
-    "isGroupMember": false,
-    "role": "Head of Sales @ McKinsey & Company",
-    "headline": "Head of Sales @ McKinsey & Company",
-    "location": "Berlin, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Head of Sales but no explicit evidence of scaling sales team from zero to 20+ in DACH.",
-    "evidence": "Head of Sales @ McKinsey & Company (2021-04 to now)",
-    "evidenceVerified": true,
-    "concerns": "No explicit scaling evidence.",
-    "finalScore": 28,
-    "bestRoute": {
-     "owner": "lerato",
-     "ownerName": "Lerato Mokoena",
-     "score": 15,
-     "strength": "weak",
-     "signals": [
-      "1 message (1 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 652 days ago",
-      "LinkedIn connection since 2022-03 (4.7 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 6,
       "personal": 0
      }
     },
@@ -1287,8 +1289,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 2824,
-    "completion": 982
+    "prompt": 2971,
+    "completion": 1234
    },
    "warning": null
   },
@@ -1305,7 +1307,7 @@
     "fit": 95,
     "match": "strong",
     "reason": "Currently Director Logistics Operations at Zalando with supply chain and operations skills.",
-    "evidence": "Director Logistics Operations @ Zalando",
+    "evidence": "Director Logistics Operations @ Zalando; Skills: Finance, Supply Chain, Recruiting, Process Design, Operations",
     "evidenceVerified": true,
     "concerns": "",
     "finalScore": 95,
@@ -1345,7 +1347,7 @@
     "fit": 95,
     "match": "strong",
     "reason": "Currently Senior Supply Chain Analyst at Zalando with skills in logistics and operations.",
-    "evidence": "Senior Supply Chain Analyst @ Zalando",
+    "evidence": "Senior Supply Chain Analyst @ Zalando; Skills: Process Design, Excel, Operations, Logistics",
     "evidenceVerified": true,
     "concerns": "",
     "finalScore": 84,
@@ -1381,13 +1383,13 @@
     "role": "Advisor & Angel @ Self-employed",
     "headline": "Operator & angel | ex-COO Cargoboard",
     "location": "Hamburg, Germany",
-    "fit": 40,
+    "fit": 50,
     "match": "partial",
-    "reason": "Worked as Logistics Lead at Zalando in the past but no current role at Zalando.",
+    "reason": "Worked as Logistics Lead at Zalando in the past but no current role there.",
     "evidence": "Logistics Lead @ Zalando (2015-03 to 2020-12)",
     "evidenceVerified": true,
-    "concerns": "No current Zalando role",
-    "finalScore": 42,
+    "concerns": "No current role at Zalando",
+    "finalScore": 50,
     "bestRoute": {
      "owner": "tom",
      "ownerName": "Tom Okafor",
@@ -1418,10 +1420,10 @@
     "location": "Berlin, Germany",
     "fit": 40,
     "match": "partial",
-    "reason": "Worked at Zalando in the past but currently not at Zalando and no current logistics role there.",
+    "reason": "Worked at Zalando in customer success but currently not in logistics or supply chain at Zalando.",
     "evidence": "Customer Success Manager @ Zalando (2010-05 to 2011-05)",
     "evidenceVerified": true,
-    "concerns": "No current Zalando role",
+    "concerns": "No current role at Zalando or in logistics/supply chain",
     "finalScore": 36,
     "bestRoute": {
      "owner": "jonas",
@@ -1540,61 +1542,6 @@
    },
    {
     "rank": 7,
-    "id": "linkedin.com/in/indrajit-banerjee-k628g71",
-    "name": "Indrajit Banerjee",
-    "linkedin": "https://www.linkedin.com/in/indrajit-banerjee-k628g71",
-    "isGroupMember": false,
-    "role": "Senior Software Engineer @ Zalando",
-    "headline": "Senior Software Engineer at Zalando",
-    "location": "Berlin, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Currently Senior Software Engineer at Zalando, no logistics or supply chain role.",
-    "evidence": "Senior Software Engineer at Zalando",
-    "evidenceVerified": true,
-    "concerns": "No logistics or supply chain role",
-    "finalScore": 30,
-    "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 31,
-     "strength": "light",
-     "signals": [
-      "3 messages (1 sent / 2 received, two-way) in 1 conversation",
-      "last message 317 days ago",
-      "LinkedIn connection since 2024-10 (2.1 years)"
-     ],
-     "breakdown": {
-      "volume": 18,
-      "balance": 8,
-      "recency": 3,
-      "tenure": 3,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 3,
-     "strength": "weak",
-     "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2024-06 (2.4 years)"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 3,
-      "personal": 0
-     }
-    },
-    "dataNotes": [
-     "sources disagree on current role: csv \"Accenture / Data Scientist\" vs enrichment \"Zalando / Senior Software Engineer\" (enrichment used)"
-    ]
-   },
-   {
-    "rank": 8,
     "id": "linkedin.com/in/max-west-francië,-van-46",
     "name": "Max van West-Francië",
     "linkedin": "https://www.linkedin.com/in/max-west-francië,-van-46",
@@ -1647,62 +1594,7 @@
     "dataNotes": []
    },
    {
-    "rank": 9,
-    "id": "linkedin.com/in/kenneth-paul",
-    "name": "Kenneth Paul",
-    "linkedin": "https://www.linkedin.com/in/kenneth-paul",
-    "isGroupMember": false,
-    "role": "Founder & CEO @ Solaris",
-    "headline": "Founder & CEO at Solaris",
-    "location": "Berlin, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Currently at Zalando but as ML Engineer, no logistics or supply chain role.",
-    "evidence": "Senior Software Engineer @ Zalando (2025-04 to now)",
-    "evidenceVerified": false,
-    "concerns": "No logistics or supply chain role",
-    "finalScore": 28,
-    "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 16,
-     "strength": "weak",
-     "signals": [
-      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
-      "last message 889 days ago",
-      "LinkedIn connection since 2021-06 (5.5 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 7,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "tom",
-     "ownerName": "Tom Okafor",
-     "score": 6,
-     "strength": "weak",
-     "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2022-01 (4.9 years)"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 6,
-      "personal": 0
-     }
-    },
-    "dataNotes": [
-     "sources disagree on current role: owners disagree: lerato=Solaris (Founder & CEO); jonas=Zalando (ML Engineer); tom=Solaris (Founder & CEO)"
-    ]
-   },
-   {
-    "rank": 10,
+    "rank": 8,
     "id": "linkedin.com/in/giorgio-binaghi",
     "name": "Giorgio Binaghi",
     "linkedin": "https://www.linkedin.com/in/giorgio-binaghi",
@@ -1712,7 +1604,7 @@
     "location": "Amsterdam, Netherlands",
     "fit": 30,
     "match": "partial",
-    "reason": "Worked at Zalando in the past as Product Manager, no logistics or supply chain role.",
+    "reason": "Worked at Zalando in product management long ago, no logistics or supply chain role.",
     "evidence": "Product Manager @ Zalando (2010-01 to 2011-05)",
     "evidenceVerified": true,
     "concerns": "No logistics or supply chain role",
@@ -1752,6 +1644,94 @@
      }
     },
     "dataNotes": []
+   },
+   {
+    "rank": 9,
+    "id": "linkedin.com/in/jeremy-marshall",
+    "name": "Jeremy Marshall",
+    "linkedin": "https://www.linkedin.com/in/jeremy-marshall",
+    "isGroupMember": false,
+    "role": "Head of Product @ N26",
+    "headline": "Head of Product | Product Strategy | DACH",
+    "location": "Hamburg, Germany",
+    "fit": 30,
+    "match": "partial",
+    "reason": "Worked at Zalando as Product Designer, no logistics or supply chain role.",
+    "evidence": "Product Designer @ Zalando (2019-12 to 2022-06)",
+    "evidenceVerified": true,
+    "concerns": "No logistics or supply chain role",
+    "finalScore": 27,
+    "bestRoute": {
+     "owner": "tom",
+     "ownerName": "Tom Okafor",
+     "score": 10,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2016-04 (10.6 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "runnerUp": {
+     "owner": "lerato",
+     "ownerName": "Lerato Mokoena",
+     "score": 9,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2019-11 (7.1 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 9,
+      "personal": 0
+     }
+    },
+    "dataNotes": []
+   },
+   {
+    "rank": 10,
+    "id": "linkedin.com/in/ekani-varkey-12",
+    "name": "Ekani Varkey",
+    "linkedin": "https://www.linkedin.com/in/ekani-varkey-12",
+    "isGroupMember": false,
+    "role": "Partnerships Manager @ Zalando",
+    "headline": "Partnerships Manager | Content Marketing | ex-HelloFresh",
+    "location": "Berlin, Germany",
+    "fit": 30,
+    "match": "partial",
+    "reason": "Currently at Zalando but in Partnerships and Content Marketing, not logistics or supply chain.",
+    "evidence": "Partnerships Manager @ Zalando (2020-06 to now)",
+    "evidenceVerified": true,
+    "concerns": "No logistics or supply chain role",
+    "finalScore": 26,
+    "bestRoute": {
+     "owner": "tom",
+     "ownerName": "Tom Okafor",
+     "score": 1,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2026-02 (0.8 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 1,
+      "personal": 0
+     }
+    },
+    "runnerUp": null,
+    "dataNotes": []
    }
   ]
  },
@@ -1789,8 +1769,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 4615,
-    "completion": 1829
+    "prompt": 4762,
+    "completion": 1556
    },
    "warning": null
   },
@@ -1806,7 +1786,7 @@
     "location": "Berlin, Germany",
     "fit": 95,
     "match": "strong",
-    "reason": "Founder of Brightloop, a climate tech company, closed seed round in March 2026.",
+    "reason": "Founder of Brightloop (battery recycling, climate tech) with seed round closed in March 2026.",
     "evidence": "Closed our seed round in March 2026 led by Speedinvest.",
     "evidenceVerified": true,
     "concerns": "",
@@ -1863,7 +1843,7 @@
     "location": "Berlin, Germany",
     "fit": 90,
     "match": "strong",
-    "reason": "Co-founder of Ostrom, a green energy company, raised €6m seed in 2025.",
+    "reason": "Co-founder of Ostrom, climate tech, raised €6m seed in 2025.",
     "evidence": "We raised our €6m seed in 2025 to make home energy simple and green.",
     "evidenceVerified": true,
     "concerns": "",
@@ -1911,6 +1891,58 @@
    },
    {
     "rank": 3,
+    "id": "linkedin.com/in/betti-hiller-d763b35",
+    "name": "Betti Hiller",
+    "linkedin": "https://www.linkedin.com/in/betti-hiller-d763b35",
+    "isGroupMember": false,
+    "role": "CEO & Co-Founder @ Stealth",
+    "headline": "CEO & Co-Founder @ Stealth",
+    "location": "Berlin, Germany",
+    "fit": 59,
+    "match": "partial",
+    "reason": "CEO & Co-Founder at Stealth since 2025, implies recent founding and likely seed stage.",
+    "evidence": "CEO & Co-Founder @ Stealth (2025-08 to now)",
+    "evidenceVerified": true,
+    "concerns": "No explicit seed round mention. The reason relies on inference, not on stated profile text.",
+    "finalScore": 52,
+    "bestRoute": {
+     "owner": "tom",
+     "ownerName": "Tom Okafor",
+     "score": 10,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2015-11 (11.1 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "runnerUp": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 9,
+     "strength": "weak",
+     "signals": [
+      "no messages on record",
+      "LinkedIn connection since 2019-07 (7.4 years)"
+     ],
+     "breakdown": {
+      "volume": 0,
+      "balance": 0,
+      "recency": 0,
+      "tenure": 9,
+      "personal": 0
+     }
+    },
+    "dataNotes": []
+   },
+   {
+    "rank": 4,
     "id": "linkedin.com/in/greta-lindholm-e621e63",
     "name": "Greta Lindholm",
     "linkedin": "https://www.linkedin.com/in/greta-lindholm-e621e63",
@@ -1920,10 +1952,10 @@
     "location": "Berlin, Germany",
     "fit": 40,
     "match": "partial",
-    "reason": "Founder in climate tech but seed round was raised in 2021, outside the last two years window.",
+    "reason": "Founder raised seed in 2021, outside last two years window.",
     "evidence": "Raised our seed in 2021 and Series A in 2023.",
     "evidenceVerified": true,
-    "concerns": "Seed round too old (2021).",
+    "concerns": "Seed round not within last two years.",
     "finalScore": 43,
     "bestRoute": {
      "owner": "jonas",
@@ -1946,357 +1978,6 @@
     "runnerUp": null,
     "dataNotes": [
      "sources disagree on current role: csv \"Nuvanta / Founder\" vs enrichment \"GetYourGuide / Founder & CEO\" (csv used: headline names the csv employer)"
-    ]
-   },
-   {
-    "rank": 4,
-    "id": "linkedin.com/in/katrin-vogelsang-b792j21",
-    "name": "Katrin Vogelsang",
-    "linkedin": "https://www.linkedin.com/in/katrin-vogelsang-b792j21",
-    "isGroupMember": false,
-    "role": "Co-Founder & CTO @ 1Komma5°",
-    "headline": "Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.)",
-    "location": "Berlin, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Ex-founder but no evidence of recent seed round or climate tech focus.",
-    "evidence": "Former founder, exited Lendhub in 2021.",
-    "evidenceVerified": true,
-    "concerns": "No recent seed round evidence.",
-    "finalScore": 35,
-    "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 66,
-     "strength": "solid",
-     "signals": [
-      "11 messages (5 sent / 6 received, two-way) in 1 conversation",
-      "last message 58 days ago",
-      "LinkedIn connection since 2020-05 (6.6 years)"
-     ],
-     "breakdown": {
-      "volume": 31,
-      "balance": 13,
-      "recency": 14,
-      "tenure": 8,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "lerato",
-     "ownerName": "Lerato Mokoena",
-     "score": 14,
-     "strength": "weak",
-     "signals": [
-      "1 message (1 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 389 days ago",
-      "LinkedIn connection since 2024-04 (2.6 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 2,
-      "tenure": 3,
-      "personal": 0
-     }
-    },
-    "dataNotes": [
-     "sources disagree on current role: csv \"Self-employed / Angel Investor & Advisor\" vs enrichment \"1Komma5° / Co-Founder & CTO\" (enrichment used)"
-    ]
-   },
-   {
-    "rank": 5,
-    "id": "linkedin.com/in/adaeze-okonkwo-69",
-    "name": "Adaeze Okonkwo",
-    "linkedin": "https://www.linkedin.com/in/adaeze-okonkwo-69",
-    "isGroupMember": false,
-    "role": "CEO & Co-Founder @ Quillbase",
-    "headline": "CEO @ Quillbase | Business Angel | Berlin",
-    "location": "Berlin Metropolitan Area",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Founder but no evidence of climate tech or seed round in last two years.",
-    "evidence": "CEO & Co-Founder @ Personio (2025-03 to now)",
-    "evidenceVerified": true,
-    "concerns": "No climate tech or seed round evidence.",
-    "finalScore": 34,
-    "bestRoute": {
-     "owner": "lerato",
-     "ownerName": "Lerato Mokoena",
-     "score": 57,
-     "strength": "solid",
-     "signals": [
-      "13 messages (4 sent / 9 received, two-way) in 1 conversation",
-      "last message 54 days ago",
-      "LinkedIn connection since 2024-09 (2.2 years)"
-     ],
-     "breakdown": {
-      "volume": 33,
-      "balance": 7,
-      "recency": 15,
-      "tenure": 3,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 31,
-     "strength": "light",
-     "signals": [
-      "1 message (1 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 84 days ago",
-      "LinkedIn connection since 2018-01 (8.9 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 12,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "dataNotes": [
-     "sources disagree on current role: csv \"Quillbase / CEO & Co-Founder\" vs enrichment \"Personio / CEO & Co-Founder\" (csv used: headline names the csv employer)"
-    ]
-   },
-   {
-    "rank": 6,
-    "id": "linkedin.com/in/christina-knight",
-    "name": "Christina Knight",
-    "linkedin": "https://www.linkedin.com/in/christina-knight",
-    "isGroupMember": false,
-    "role": "CEO & Co-Founder @ Tier Mobility",
-    "headline": "CEO & Co-Founder | Strategy | DACH",
-    "location": "Amsterdam, Netherlands",
-    "fit": 30,
-    "match": "partial",
-    "reason": "CEO & Co-Founder but no seed round or climate tech evidence.",
-    "evidence": "CEO & Co-Founder @ Tier Mobility (2023-01 to now)",
-    "evidenceVerified": true,
-    "concerns": "No seed round or climate tech evidence.",
-    "finalScore": 33,
-    "bestRoute": {
-     "owner": "lerato",
-     "ownerName": "Lerato Mokoena",
-     "score": 48,
-     "strength": "solid",
-     "signals": [
-      "4 messages (2 sent / 2 received, two-way) in 1 conversation",
-      "last message 349 days ago",
-      "LinkedIn connection since 2017-08 (9.3 years)"
-     ],
-     "breakdown": {
-      "volume": 20,
-      "balance": 15,
-      "recency": 3,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 10,
-     "strength": "weak",
-     "signals": [
-      "no messages on record",
-      "LinkedIn connection since 2018-09 (8.2 years)"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "dataNotes": [
-     "sources disagree on current role: csv \"Axel Springer / Analyst\" vs enrichment \"Tier Mobility / CEO & Co-Founder\" (enrichment used)"
-    ]
-   },
-   {
-    "rank": 7,
-    "id": "linkedin.com/in/dragica-kroker-c568b99",
-    "name": "Dragica Kroker",
-    "linkedin": "https://www.linkedin.com/in/dragica-kroker-c568b99",
-    "isGroupMember": false,
-    "role": "CEO & Co-Founder @ Knowunity",
-    "headline": "CEO & Co-Founder @ Knowunity",
-    "location": "Munich, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "CEO & Co-Founder but no evidence of seed round or climate tech focus.",
-    "evidence": "CEO & Co-Founder @ Knowunity (2022-07 to now)",
-    "evidenceVerified": true,
-    "concerns": "No seed round or climate tech evidence.",
-    "finalScore": 31,
-    "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 35,
-     "strength": "light",
-     "signals": [
-      "3 messages (2 sent / 1 received, two-way) in 1 conversation",
-      "last message 698 days ago",
-      "LinkedIn connection since 2016-05 (10.5 years)"
-     ],
-     "breakdown": {
-      "volume": 18,
-      "balance": 8,
-      "recency": 0,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "tom",
-     "ownerName": "Tom Okafor",
-     "score": 18,
-     "strength": "weak",
-     "signals": [
-      "saved in Tom's phone contacts",
-      "no messages on record",
-      "LinkedIn connection since 2019-03 (7.7 years)"
-     ],
-     "breakdown": {
-      "volume": 0,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 10,
-      "personal": 8
-     }
-    },
-    "dataNotes": []
-   },
-   {
-    "rank": 8,
-    "id": "linkedin.com/in/curt-scheuermann",
-    "name": "Curt Scheuermann",
-    "linkedin": "https://www.linkedin.com/in/curt-scheuermann",
-    "isGroupMember": false,
-    "role": "Founder & CEO @ Mondu",
-    "headline": "Founder & CEO",
-    "location": "Berlin, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Founder & CEO but no seed round or climate tech evidence.",
-    "evidence": "Founder & CEO @ Mondu (2025-09 to now)",
-    "evidenceVerified": true,
-    "concerns": "No seed round or climate tech evidence.",
-    "finalScore": 30,
-    "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 29,
-     "strength": "light",
-     "signals": [
-      "3 messages (3 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 456 days ago",
-      "LinkedIn connection since 2014-06 (12.5 years)"
-     ],
-     "breakdown": {
-      "volume": 18,
-      "balance": 0,
-      "recency": 1,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
-    "dataNotes": []
-   },
-   {
-    "rank": 9,
-    "id": "linkedin.com/in/brian-rijn-7",
-    "name": "Brian Rijn",
-    "linkedin": "https://www.linkedin.com/in/brian-rijn-7",
-    "isGroupMember": false,
-    "role": "CEO & Co-Founder @ Knowunity",
-    "headline": "CEO & Co-Founder at Knowunity",
-    "location": "Vienna, Austria",
-    "fit": 30,
-    "match": "partial",
-    "reason": "CEO & Co-Founder but no seed round or climate tech evidence.",
-    "evidence": "CEO & Co-Founder @ Knowunity (2025-10 to now)",
-    "evidenceVerified": true,
-    "concerns": "No seed round or climate tech evidence.",
-    "finalScore": 29,
-    "bestRoute": {
-     "owner": "priya",
-     "ownerName": "Priya Nair",
-     "score": 25,
-     "strength": "light",
-     "signals": [
-      "2 messages (0 sent / 2 received, one-way, incoming only) in 1 conversation",
-      "last message 452 days ago",
-      "LinkedIn connection since 2016-12 (10.0 years)"
-     ],
-     "breakdown": {
-      "volume": 14,
-      "balance": 0,
-      "recency": 1,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 21,
-     "strength": "light",
-     "signals": [
-      "1 message (1 sent / 0 received, one-way, outgoing only) in 1 conversation",
-      "last message 111 days ago",
-      "LinkedIn connection since 2025-09 (1.3 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 11,
-      "tenure": 2,
-      "personal": 0
-     }
-    },
-    "dataNotes": []
-   },
-   {
-    "rank": 10,
-    "id": "linkedin.com/in/lukas-feldmann-g933j14",
-    "name": "Lukas Feldmann",
-    "linkedin": "https://www.linkedin.com/in/lukas-feldmann-g933j14",
-    "isGroupMember": false,
-    "role": "CTO & Co-Founder @ Fieldsense",
-    "headline": "CTO @ Fieldsense | soil carbon measurement",
-    "location": "Munich, Germany",
-    "fit": 30,
-    "match": "partial",
-    "reason": "Founder of a soil carbon measurement company but no explicit seed round in last two years.",
-    "evidence": "CTO @ Fieldsense | soil carbon measurement",
-    "evidenceVerified": true,
-    "concerns": "No seed round evidence.",
-    "finalScore": 28,
-    "bestRoute": {
-     "owner": "tom",
-     "ownerName": "Tom Okafor",
-     "score": 18,
-     "strength": "weak",
-     "signals": [
-      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
-      "last message 816 days ago",
-      "LinkedIn connection since 2019-10 (7.2 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 0,
-      "tenure": 9,
-      "personal": 0
-     }
-    },
-    "runnerUp": null,
-    "dataNotes": [
-     "sources disagree on current role: csv \"Fieldsense / CTO & Co-Founder\" vs enrichment \"Tessera Health / Founder\" (csv used: headline names the csv employer)"
     ]
    }
   ]
@@ -2331,8 +2012,8 @@
    "model": "gpt-4.1-mini",
    "cached": true,
    "usage": {
-    "prompt": 4248,
-    "completion": 1605
+    "prompt": 4395,
+    "completion": 1872
    },
    "warning": null
   },
@@ -2348,7 +2029,7 @@
     "location": "Berlin, Germany",
     "fit": 95,
     "match": "strong",
-    "reason": "Explicit experience as fractional CFO for startups including 12 financing rounds for German GmbHs.",
+    "reason": "Fractional CFO for startups with experience running 12 financing rounds for German GmbHs including notary process and cap tables.",
     "evidence": "Fractional CFO for startups | Seed to Series B | GmbH, VSOP, Kapitalerhöhung; Ran 12 financing rounds for German GmbHs incl. notary process and cap tables.",
     "evidenceVerified": true,
     "concerns": "",
@@ -2444,10 +2125,10 @@
     "location": "Berlin, Germany",
     "fit": 40,
     "match": "partial",
-    "reason": "Founder with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
+    "reason": "Founder with fundraising experience but no CFO or fractional CFO role or GmbH focus.",
     "evidence": "Closed our seed round in March 2026 led by Speedinvest.",
     "evidenceVerified": true,
-    "concerns": "No CFO or GmbH fundraising experience.",
+    "concerns": "No fractional CFO or GmbH fundraising experience.",
     "finalScore": 42,
     "bestRoute": {
      "owner": "tom",
@@ -2501,8 +2182,8 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Founder with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
-    "evidence": "Founder | Hiring | DACH",
+    "reason": "Founder with fundraising experience but no CFO or GmbH fundraising stated.",
+    "evidence": "Fundraising",
     "evidenceVerified": true,
     "concerns": "No CFO or GmbH fundraising experience.",
     "finalScore": 36,
@@ -2547,6 +2228,45 @@
    },
    {
     "rank": 5,
+    "id": "linkedin.com/in/sebastian-hartl-h319j26",
+    "name": "Sebastian Hartl",
+    "linkedin": "https://www.linkedin.com/in/sebastian-hartl-h319j26",
+    "isGroupMember": false,
+    "role": "Partner @ HV Capital",
+    "headline": "Partner @ HV Capital | Series B+ growth",
+    "location": "Berlin, Germany",
+    "fit": 30,
+    "match": "partial",
+    "reason": "Partner at VC with Series B+ experience but no CFO or GmbH fundraising stated.",
+    "evidence": "I lead Series B and later rounds in fintech and marketplaces.",
+    "evidenceVerified": true,
+    "concerns": "No CFO or GmbH fundraising experience.",
+    "finalScore": 30,
+    "bestRoute": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 27,
+     "strength": "light",
+     "signals": [
+      "2 messages (0 sent / 2 received, one-way, incoming only) in 1 conversation",
+      "last message 331 days ago",
+      "LinkedIn connection since 2015-07 (11.4 years)"
+     ],
+     "breakdown": {
+      "volume": 14,
+      "balance": 0,
+      "recency": 3,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "runnerUp": null,
+    "dataNotes": [
+     "sources disagree on current role: csv \"HV Capital / Partner\" vs enrichment \"Lakestar / Partner\" (csv used: headline names the csv employer)"
+    ]
+   },
+   {
+    "rank": 6,
     "id": "linkedin.com/in/gilbert-dehmel-a429k86",
     "name": "Gilbert Dehmel",
     "linkedin": "https://www.linkedin.com/in/gilbert-dehmel-a429k86",
@@ -2556,10 +2276,10 @@
     "location": "Hamburg, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Co-founder with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
+    "reason": "Co-founder with fundraising experience but not CFO or fractional CFO for GmbHs.",
     "evidence": "Fundraising",
     "evidenceVerified": true,
-    "concerns": "No CFO or GmbH fundraising experience.",
+    "concerns": "No fractional CFO or GmbH fundraising experience.",
     "finalScore": 29,
     "bestRoute": {
      "owner": "lerato",
@@ -2601,7 +2321,7 @@
     ]
    },
    {
-    "rank": 6,
+    "rank": 7,
     "id": "linkedin.com/in/lena-brueckner-8",
     "name": "Lena Brückner",
     "linkedin": "https://www.linkedin.com/in/lena-brueckner-8",
@@ -2611,8 +2331,8 @@
     "location": "Munich, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Angel investor with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
-    "evidence": "Angel investor | consumer & D2C | Munich",
+    "reason": "Angel investor with fundraising experience but no CFO or GmbH fundraising stated.",
+    "evidence": "Fundraising",
     "evidenceVerified": true,
     "concerns": "No CFO or GmbH fundraising experience.",
     "finalScore": 28,
@@ -2640,7 +2360,7 @@
     ]
    },
    {
-    "rank": 7,
+    "rank": 8,
     "id": "linkedin.com/in/garima-narayan",
     "name": "Garima Narayan",
     "linkedin": "https://www.linkedin.com/in/garima-narayan",
@@ -2650,8 +2370,8 @@
     "location": "Berlin, Germany",
     "fit": 30,
     "match": "partial",
-    "reason": "Founder & CEO with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
-    "evidence": "Founder & CEO at Fieldsense",
+    "reason": "Founder with fundraising experience but no CFO or GmbH fundraising stated.",
+    "evidence": "Fundraising",
     "evidenceVerified": true,
     "concerns": "No CFO or GmbH fundraising experience.",
     "finalScore": 27,
@@ -2692,7 +2412,7 @@
     "dataNotes": []
    },
    {
-    "rank": 8,
+    "rank": 9,
     "id": "linkedin.com/in/stella-notarbartolo-g462b68",
     "name": "Stella Notarbartolo",
     "linkedin": "https://www.linkedin.com/in/stella-notarbartolo-g462b68",
@@ -2702,7 +2422,7 @@
     "location": "Berlin Metropolitan Area",
     "fit": 30,
     "match": "partial",
-    "reason": "Co-founder with fundraising experience but no CFO or GmbH fundraising explicitly mentioned.",
+    "reason": "Co-founder with fundraising experience but no CFO or GmbH fundraising stated.",
     "evidence": "Fundraising",
     "evidenceVerified": true,
     "concerns": "No CFO or GmbH fundraising experience.",

@@ -1,9 +1,9 @@
 node_modules/
 dist/
-.env
 .DS_Store
 data/
 *.pdf
 .claude/
 out/
 results.keyword.*
+config.bat

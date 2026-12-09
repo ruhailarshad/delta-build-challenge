@@ -109,6 +109,16 @@ export function hasAvailabilitySignal(blob: string): boolean {
 }
 
 const NOT_STATED = 'Openness to a new role is not stated in the profile.';
+const INFERRED = 'The reason relies on inference, not on stated profile text.';
+
+/**
+ * Reasoning that hedges ("likely", "implies") cannot score above 59. The prompt asks for this too, but the model
+ * does not always follow it, so code enforces it. Only the reason is checked: concerns often nitpick a minor detail
+ * ("no explicit mention of cheque size") on an otherwise well-evidenced match, so they must not trigger the cap.
+ */
+export function isInferred(reason: string): boolean {
+  return /\b(likely|probably|presumably|implies|implied|suggests?|may be|might be|possibly|appears to|assum\w+)\b/i.test(reason);
+}
 
 function key(model: string, system: string, user: string): string {
   return createHash('sha256').update(`${model}\n${system}\n${user}`).digest('hex').slice(0, 32);
@@ -200,6 +210,10 @@ export async function llmRerank(
     if (needsAvailability && !hasAvailabilitySignal(profileBlob(c.person)) && fit > 59) {
       fit = 59;
       if (!/\bopen|availab|looking/i.test(concerns)) concerns = [concerns, NOT_STATED].filter(Boolean).join(' ');
+    }
+    if (fit > 59 && isInferred(r.reason)) {
+      fit = 59;
+      if (!concerns.includes(INFERRED)) concerns = [concerns, INFERRED].filter(Boolean).join(' ');
     }
     return { id: c.person.id, fit, match: fit < 60 && r.match === 'strong' ? 'partial' : r.match, reason: r.reason, evidence: r.evidence, concerns, verified, source: 'llm' as const };
   });

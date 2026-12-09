@@ -6,7 +6,7 @@ import { Bm25Index } from '../src/search/bm25.js';
 import { parseQuery } from '../src/search/query.js';
 import { retrieve } from '../src/search/retrieve.js';
 import { evidenceVerified, norm, profileBlob } from '../src/search/text.js';
-import { hasAvailabilitySignal, requiresAvailability, templateRerank } from '../src/search/rerank.js';
+import { hasAvailabilitySignal, isInferred, requiresAvailability, templateRerank } from '../src/search/rerank.js';
 import { blendScore } from '../src/search/index.js';
 import type { Route } from '../src/route/score.js';
 
@@ -106,6 +106,23 @@ test('availability guardrail: only requests about openness trigger it, and only 
   // fitting the skills and being employed is not openness
   assert.ok(!hasAvailabilitySignal(blob('Python and PostgreSQL person. Designing the shipment data platform at Forto.')));
   assert.ok(!hasAvailabilitySignal(blob('Senior Backend Engineer @ Langdock (2020-11 to now)')));
+});
+
+test('evidence spliced across two fields passes; a quote with an invented tail fails', () => {
+  const k = person({
+    id: 'k', name: 'K', headline: 'Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.)',
+    about: 'Former founder, exited Lendhub in 2021. Since then I write €25-50k first cheques into B2B SaaS teams at pre-seed, mostly in Berlin.',
+  });
+  const blob = profileBlob(k);
+  assert.ok(evidenceVerified('Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.) Since then I write €25-50k first cheques into B2B SaaS teams at pre-seed, mostly in Berlin.', blob));
+  assert.ok(!evidenceVerified('Angel investor (40+ pre-seed/seed B2B SaaS) | ex-founder Lendhub (acq.) Since then I write €25-50k first cheques into B2B SaaS teams at pre-seed, mostly in Berlin. Portfolio includes three unicorns and a Series B lead.', blob));
+});
+
+test('isInferred: hedged reasons are caught, plain statements are not', () => {
+  assert.ok(isInferred('CEO at Stealth since 2025, implies recent founding and likely seed stage.'));
+  assert.ok(isInferred('Engineer, likely open to new roles.'));
+  assert.ok(!isInferred('Backs pre-seed B2B SaaS founders as first cheque.'));
+  assert.ok(!isInferred('Based in Berlin, angel invests in early B2B software companies at pre-seed and seed.'));
 });
 
 test('blendScore: a group member does not outrank a better-fitting stranger just by being reachable', () => {

@@ -11,7 +11,7 @@ Needs Node 20.12 or newer (tested on 26). The data pack is not in the repo; put 
 ```bash
 npm install
 npm run ingest              # data/ -> out/people.json, out/merge_log.csv, out/quality.json
-npm test                    # 29 tests
+npm test                    # 32 tests
 npm run run                 # all six requests -> results.json, results.md
 npm run run -- --no-llm     # same, keyword ranking only (no API, no cost) -> results.keyword.*
 npm run run -- --q=4        # re-run one request and replace only its entry in results.json
@@ -63,7 +63,8 @@ What the data actually needed (counts from `out/quality.json`):
 - **Everything else is scoring, nothing is excluded:** BM25 over weighted fields (headline, role, about, skills, experience, location) with bigrams for phrases, a small synonym table at lower weight, and soft boosts for a named city, DACH, and "last N years" (profile text mentioning a recent year).
 - Top 40 by score go to the LLM. If the company filter leaves fewer than 10 people, all of them go.
 - **LLM rerank** (`gpt-4.1-mini`, temperature 0, strict JSON schema): one call per request. It sees only the profile text, today's date and a rubric (what 90, 60 and 30 mean). It must quote a snippet from the profile as evidence.
-- **Checking the model:** each evidence quote is verified to exist in that person's profile. If it does not, the fit is capped at 50 and the UI flags it. Missing answers become fit 0. Scores are clamped. The check accepts quotes made of exact sentence pieces (the model often skips words inside a sentence) but rejects any piece that is not in the profile.
+- **Checking the model:** each evidence quote is verified to exist in that person's profile. If it does not, the fit is capped at 50 and the UI flags it. Missing answers become fit 0. Scores are clamped. The check accepts quotes made of exact sentence pieces (the model often skips words inside a sentence), or a quote joined across two fields (at least 90% of its three-word runs must exist in the profile), but rejects invented text. One result in the final output still has an unverified quote and is flagged in the UI.
+- **Hedge rule (found by rerunning the prompt):** a reason containing "likely", "implies", "suggests" and similar cannot score above 59. This caught a founder scored 85 for "implies recent founding and likely seed stage" with no climate or seed wording in the profile. I first also capped on the model's own concern line ("no explicit mention of ..."), but that wrongly capped a well-evidenced angel investor over a minor detail, so only the reason is checked.
 - **Availability rule (found by reviewing request 3):** the first run scored a backend engineer 90 for "might be open to a new role" with no such wording in his profile; the model had written "likely open". The prompt now requires explicit wording ("#OpenToWork", "looking for my next role", "open to new opportunities") for any availability requirement, and code enforces it independently: if the request asks for openness and the profile has no such wording, fit is capped at 59 and a concern is added. The quote check cannot catch this class of error, because the quote is real but does not support the claim.
 
 ### 3. Route strength (`src/route`)
@@ -92,7 +93,7 @@ Capped at 100. Labels: strong 70+, solid 40+, light 20+, weak below. Every route
 ## Known limits (please read)
 
 - **No measured search quality.** I skipped hand-labelling expected people, so there is no precision figure. Results were spot-checked by hand against profile text, and the tests cover URL normalisation, merging, conflict rules, the company filter, evidence checking and route scoring, but not ranking quality.
-- **Request 3 depends on explicit "open to work" wording, which only a few profiles have** (for example "#OpenToWork", "looking for my next role"). People who are open but do not say so are capped at 59 or lower. Some displayed roles still disagree with the profile text (Tobias Reinholt shows "DevOps Engineer" in the card header while his headline and about say senior backend). Only request 3 was rerun with the tightened prompt; requests 1, 2, 4, 5 and 6 are cached answers from the previous prompt, which differs only in the availability rule and the "reason must be stated in the profile" line. A full rerun costs about three cents.
+- **Request 3 depends on explicit "open to work" wording, which only a few profiles have** (for example "#OpenToWork", "looking for my next role"). People who are open but do not say so are capped at 59 or lower. Some displayed roles still disagree with the profile text (Tobias Reinholt shows "DevOps Engineer" in the card header while his headline and about say senior backend). All six requests were run with the final prompt.
 - **Displayed role can lag the headline** when the headline names no employer (Anja Riedel shows "Chief of Staff at Delivery Hero" while her headline and CSV say fractional CFO). The reason text and headline are correct.
 - **Message text is boilerplate** (12 distinct strings), so only counts, direction and dates are used, never content.
 - **Route strength for most people is weak** (about half of the people have no messages with any owner). That is realistic, not a bug.
