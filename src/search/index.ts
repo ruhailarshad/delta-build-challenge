@@ -49,6 +49,7 @@ export class Searcher {
     this.index = new Bm25Index(people);
   }
 
+  /** Runs one request end to end: parse, pick candidates, score them, add routes, sort and return the top results. */
   async search(query: string, opts: SearchOptions): Promise<QueryResult> {
     const parsed = parseQuery(query, this.people, AS_OF);
     const r = retrieve(parsed, this.people, this.index, RERANK_TOP_N);
@@ -115,6 +116,7 @@ export function blendScore(fit: number, route: Route | null): number {
   return Math.round(FIT_WEIGHT * fit + (1 - FIT_WEIGHT) * routeScore);
 }
 
+/** Builds the data caveats shown for a person, e.g. sources disagree on their job or they are not on LinkedIn. */
 function dataNotes(p: Person): string[] {
   const notes: string[] = [];
   const csv = majorityRole(p);

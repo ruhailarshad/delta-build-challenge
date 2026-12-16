@@ -6,10 +6,12 @@ import { buildPeople, type EnrichmentRow, type OwnerInput } from './merge.js';
 
 import { AS_OF } from '../config.js';
 
+/** Reads a file from disk and returns its text. */
 function read(path: string): string {
   return readFileSync(path, 'utf8');
 }
 
+/** Reads every raw file in the data folder (4 exports, Tom's contacts, enrichment) into the input that buildPeople expects. */
 export function loadInput(dataDir: string) {
   const owners: OwnerInput[] = OWNERS.map((def) => {
     const dir = join(dataDir, def.dir);
@@ -31,10 +33,12 @@ export function loadInput(dataDir: string) {
   return { owners, google, enrichment, asOf: AS_OF };
 }
 
+/** Wraps a value in quotes when it contains a comma, quote or line break, so it stays one cell in the CSV. */
 function csvEscape(s: string): string {
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+/** Runs the ingest: loads the raw data, merges it, and writes people.json, merge_log.csv and quality.json to the out folder. */
 function main() {
   const dataDir = resolve(process.argv[2] ?? 'data');
   const outDir = resolve(process.argv[3] ?? 'out');

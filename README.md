@@ -59,7 +59,7 @@ What the data actually needed (counts from `out/quality.json`):
 
 ### 2. Search (`src/search`)
 
-- **Only hard filter: a company named in the request.** It is matched case-sensitively against companies that exist in the data (so "Zalando" filters, "angel" does not). A person passes if the company is current or past in any source (CSV, enrichment, experience). Current employees get a boost over former ones.
+- **Only hard filter: a company named in the request.** It is matched case-insensitively against companies that exist in the data (so "Zalando" filters, "angel" does not). A person passes if the company is current or past in any source (CSV, enrichment, experience). Current employees get a boost over former ones.
 - **Everything else is scoring, nothing is excluded:** BM25 over weighted fields (headline, role, about, skills, experience, location) with bigrams for phrases, a small synonym table at lower weight, and soft boosts for a named city, DACH, and "last N years" (profile text mentioning a recent year).
 - Top 40 by score go to the LLM. If the company filter leaves fewer than 10 people, all of them go.
 - **LLM rerank** (`gpt-4.1-mini`, temperature 0, strict JSON schema): one call per request. It sees only the profile text, today's date and a rubric (what 90, 60 and 30 mean). It must quote a snippet from the profile as evidence.

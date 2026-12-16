@@ -33,6 +33,7 @@ function foldWords(s: string): string {
     .trim();
 }
 
+/** Cuts a plural ending so "companies" and "company" match. */
 export function stem(t: string): string {
   if (t.length > 4 && t.endsWith('ies')) return t.slice(0, -3) + 'y';
   if (t.length > 3 && t.endsWith('s') && !t.endsWith('ss')) return t.slice(0, -1);

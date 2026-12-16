@@ -33,7 +33,8 @@ const PEOPLE: Person[] = [
 test('parseQuery: only a company named in the request becomes the hard filter', () => {
   assert.equal(parseQuery('Who could introduce me to someone at Zalando working on logistics', PEOPLE, ASOF).company?.name, 'Zalando');
   assert.equal(parseQuery('Angel investors in Berlin who backed B2B SaaS', PEOPLE, ASOF).company, null);
-  assert.equal(parseQuery('someone at zalando', PEOPLE, ASOF).company, null); // case-sensitive on purpose
+  assert.equal(parseQuery('someone at zalando', PEOPLE, ASOF).company?.name, 'Zalando'); // case-insensitive
+  assert.equal(parseQuery('freelance designers', PEOPLE, ASOF).company, null); // non-companies never filter
 });
 
 test('parseQuery: Berlin is a soft city signal, DACH and "last two years" are parsed, not filtered', () => {

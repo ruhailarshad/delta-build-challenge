@@ -23,6 +23,7 @@ export interface Retrieval {
 
 const MIN_BEFORE_SEND_ALL = 10;
 
+/** Says whether the person works at the company now, worked there in the past, or neither. */
 function companyLink(p: Person, fold: string): 'current' | 'past' | null {
   if (foldCompany(p.company) === fold) return 'current';
   const csvCurrent = p.snapshots.some((s) => foldCompany(s.company) === fold);
@@ -32,6 +33,7 @@ function companyLink(p: Person, fold: string): 'current' | 'past' | null {
   return null;
 }
 
+/** Picks the candidates for the LLM: company filter, keyword score plus boosts, then the top N. */
 export function retrieve(parsed: ParsedQuery, people: Person[], index: Bm25Index, topN: number): Retrieval {
   const raw = index.score(parsed.terms);
   const max = Math.max(...raw, 1e-9);

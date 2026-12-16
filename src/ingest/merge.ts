@@ -57,6 +57,7 @@ export interface BuildResult {
 
 const ownerOrder = new Map<OwnerId, number>(OWNERS.map((o, i) => [o.id, i]));
 
+/** Creates an empty person record with the given ID and name; every other field starts blank. */
 function newPerson(id: string, name: string): Person {
   return {
     id,
@@ -84,6 +85,7 @@ function newPerson(id: string, name: string): Person {
   };
 }
 
+/** Returns the link between this person and one group member, creating an empty one if it does not exist yet. */
 function getEdge(p: Person, owner: OwnerId): Edge {
   let e = p.edges.find((x) => x.owner === owner);
   if (!e) {
@@ -114,12 +116,14 @@ export function majorityRole(p: Person): { company: string; title: string } | nu
   return best ? { company: best.company, title: best.title } : null;
 }
 
+/** Picks the current job from a job list: the one with no end date, or the latest-started if there are several. */
 function currentExperience(exp: Experience[]): Experience | null {
   const cur = exp.filter((e) => e.end === null);
   if (!cur.length) return null;
   return cur.sort((a, b) => (b.start ?? '').localeCompare(a.start ?? ''))[0];
 }
 
+/** Converts the enrichment file's job list into our Experience shape, with dates like "Nov 2019" turned into "2019-11". */
 function toExperience(rows: EnrichmentRow['experience']): Experience[] {
   return rows.map((e) => ({
     company: (e.company ?? '').trim(),
@@ -130,6 +134,7 @@ function toExperience(rows: EnrichmentRow['experience']): Experience[] {
   }));
 }
 
+/** Merges all raw files into one cleaned record per person, plus a log of every decision and a set of counts. */
 export function buildPeople(input: BuildInput): BuildResult {
   const log: LogEntry[] = [];
   const stats: Record<string, number> = {};
@@ -137,6 +142,9 @@ export function buildPeople(input: BuildInput): BuildResult {
   const people = new Map<string, Person>();
 
   // 1. connections ---------------------------------------------------------
+  // - Skip rows with no usable URL (junk) and repeats within one export (duplicates)
+  // - Same cleaned URL in another export = same person, so one record
+  // - Save the name as written, the company and title as written, the email, and the connection date
   for (const o of input.owners) {
     const seen = new Set<string>();
     for (const row of o.connections) {
@@ -164,6 +172,9 @@ export function buildPeople(input: BuildInput): BuildResult {
   }
 
   // 2. owners as people ---------------------------------------------------
+  // - The 4 group members are added as searchable people
+  // - Data comes from their Profile.csv and Positions.csv
+  // - Current job = the position with no end date
   for (const o of input.owners) {
     const p = newPerson(o.def.url, o.def.name);
     p.isOwner = true;
@@ -190,6 +201,9 @@ export function buildPeople(input: BuildInput): BuildResult {
   }
 
   // 3. messages -> edge signals -------------------------------------------
+  // - Find the other person in each message; skip group messages
+  // - Count total, sent, received, conversations, first and last date
+  // - Message text is never kept
   for (const o of input.owners) {
     const ownerFold = foldName(o.def.name);
     const convs = new Map<string, Set<string>>();
@@ -241,6 +255,10 @@ export function buildPeople(input: BuildInput): BuildResult {
   }
 
   // 4. enrichment ----------------------------------------------------------
+  // - Add headline, about, experience, skills and location, matched by URL
+  // - No enrichment, or dated after "today": use the CSV role
+  // - Otherwise enrichment wins; if the employers differ, the headline decides
+  // - Every disagreement is saved on the person and logged
   const enrichById = new Map(input.enrichment.map((j) => [normalizeUrl(j.profile_url), j]));
   for (const p of people.values()) {
     if (p.isOwner) continue;
@@ -306,6 +324,9 @@ export function buildPeople(input: BuildInput): BuildResult {
   }
 
   // 5. Tom's Google contacts ----------------------------------------------
+  // - Match to a known person by email, then by name
+  // - Match: add Tom's note and label to his edge
+  // - No match: add a "not on LinkedIn" person
   const byFold = new Map<string, Person[]>();
   const byEmail = new Map<string, Person>();
   for (const p of people.values()) {
@@ -352,6 +373,8 @@ export function buildPeople(input: BuildInput): BuildResult {
   }
 
   // 6. finish --------------------------------------------------------------
+  // - Sort edges and names so the output is the same every run
+  // - Count the totals for quality.json
   for (const p of people.values()) {
     p.edges.sort((a, b) => ownerOrder.get(a.owner)! - ownerOrder.get(b.owner)!);
     p.rawNames.sort();

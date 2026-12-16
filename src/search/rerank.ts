@@ -74,6 +74,7 @@ const SCHEMA = {
   },
 };
 
+/** Turns one candidate into the profile text that is sent to the LLM. */
 export function card(i: number, c: Candidate, companyName: string | null): string {
   const p = c.person;
   const csv = majorityRole(p);
@@ -120,6 +121,7 @@ export function isInferred(reason: string): boolean {
   return /\b(likely|probably|presumably|implies|implied|suggests?|may be|might be|possibly|appears to|assum\w+)\b/i.test(reason);
 }
 
+/** Fingerprint of the model, rules and message, used as the cache file name. */
 function key(model: string, system: string, user: string): string {
   return createHash('sha256').update(`${model}\n${system}\n${user}`).digest('hex').slice(0, 32);
 }
@@ -143,6 +145,7 @@ export function templateRerank(candidates: Candidate[], warning: string | null):
   return { items, model: null, cached: false, usage: null, warning };
 }
 
+/** Scores the candidates with OpenAI (or the cached answer), then applies the quote check and score caps. */
 export async function llmRerank(
   request: string,
   candidates: Candidate[],

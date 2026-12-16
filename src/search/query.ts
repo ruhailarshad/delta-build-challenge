@@ -50,8 +50,9 @@ const NON_COMPANIES = new Set(['self-employed', 'freelance', 'stealth', 'remote'
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+/** Reads the request text into a company filter, city / DACH / recent-years signals and weighted search words. */
 export function parseQuery(raw: string, people: Person[], asOf: string): ParsedQuery {
-  // --- company (hard filter): exact, case-sensitive match against companies that exist in the data
+  // --- company (hard filter): exact, case-insensitive match against companies that exist in the data
   const names = new Set<string>();
   for (const p of people) {
     if (p.company) names.add(p.company);
@@ -61,7 +62,7 @@ export function parseQuery(raw: string, people: Person[], asOf: string): ParsedQ
   let company: ParsedQuery['company'] = null;
   for (const n of [...names].sort((a, b) => b.length - a.length)) {
     if (n.length < 3 || NON_COMPANIES.has(n.toLowerCase())) continue;
-    if (new RegExp(`(?<![\\p{L}\\d])${escapeRe(n)}(?![\\p{L}\\d])`, 'u').test(raw)) {
+    if (new RegExp(`(?<![\\p{L}\\d])${escapeRe(n)}(?![\\p{L}\\d])`, 'iu').test(raw)) {
       company = { name: n, fold: foldCompany(n) };
       break;
     }
@@ -94,6 +95,7 @@ export function parseQuery(raw: string, people: Person[], asOf: string): ParsedQ
   };
 }
 
+/** True if the person is in Germany, Austria or Switzerland. */
 export function inDach(p: Person): boolean {
   return isDach(p.country);
 }

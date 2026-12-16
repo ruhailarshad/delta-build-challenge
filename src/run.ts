@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { AS_OF } from './config.js';
+import { AS_OF, RESULTS_PER_QUERY } from './config.js';
 import { QUERIES } from './queries.js';
 import { Searcher, type QueryResult } from './search/index.js';
 import type { Person } from './types.js';
@@ -66,7 +66,7 @@ async function main() {
     tokensOut += r.rerank.usage?.completion ?? 0;
     console.log(`\n${q}`);
     console.log(`  filter: ${r.parsed.company ?? 'none'} | cities: ${r.parsed.cities.join(',') || '-'} | sent ${r.funnel.sentToRerank}/${r.funnel.people} | ${r.rerank.source}${r.rerank.cached ? ' (cached)' : ''}${r.rerank.warning ? ' | ' + r.rerank.warning : ''}`);
-    r.results.slice(0, 5).forEach((x) =>
+    r.results.slice(0, RESULTS_PER_QUERY).forEach((x) =>
       console.log(`  ${x.rank}. ${x.name.padEnd(22)} fit ${String(x.fit).padStart(3)} route ${String(x.bestRoute?.score ?? 0).padStart(3)} via ${x.bestRoute?.ownerName ?? '-'} | ${x.role}`),
     );
   }
