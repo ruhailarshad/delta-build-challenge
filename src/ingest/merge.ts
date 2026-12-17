@@ -116,7 +116,6 @@ export function majorityRole(p: Person): { company: string; title: string } | nu
   return best ? { company: best.company, title: best.title } : null;
 }
 
-/** Picks the current job from a job list: the one with no end date, or the latest-started if there are several. */
 function currentExperience(exp: Experience[]): Experience | null {
   const cur = exp.filter((e) => e.end === null);
   if (!cur.length) return null;

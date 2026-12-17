@@ -778,7 +778,7 @@
    "cached": true,
    "usage": {
     "prompt": 4609,
-    "completion": 2114
+    "completion": 2178
    },
    "warning": null
   },
@@ -792,13 +792,13 @@
     "role": "DevOps Engineer @ Klarvio",
     "headline": "Senior Backend Engineer",
     "location": "Berlin, Germany",
-    "fit": 90,
+    "fit": 95,
     "match": "strong",
-    "reason": "Senior backend engineer with 8 years experience, Python, PostgreSQL, explicitly looking for next role.",
-    "evidence": "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL. Left Tier Mobility in Oct 2026 and looking for my next role.",
+    "reason": "Senior backend engineer with 8 years experience, Python, PostgreSQL, explicitly looking for next role in Berlin.",
+    "evidence": "Senior backend engineer (8 yrs). Python, FastAPI, PostgreSQL, a bit of Go. Left Tier Mobility in Oct 2026 and looking for my next role in Berlin.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 85,
+    "finalScore": 89,
     "bestRoute": {
      "owner": "priya",
      "ownerName": "Priya Nair",
@@ -831,13 +831,13 @@
     "role": "DevOps Engineer @ Parloa",
     "headline": "Backend Engineer | #OpenToWork",
     "location": "Berlin, Germany",
-    "fit": 85,
+    "fit": 90,
     "match": "strong",
-    "reason": "Backend engineer with 6 years Python and Postgres, explicitly #OpenToWork.",
-    "evidence": "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS.",
+    "reason": "Backend engineer with 6 years Python and Postgres, explicitly #OpenToWork, located in Berlin.",
+    "evidence": "#OpenToWork Backend engineer, 6 years Python, Postgres, AWS. Kenjo is winding down its Berlin office.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 74,
+    "finalScore": 78,
     "bestRoute": {
      "owner": "jonas",
      "ownerName": "Jonas Weber",
@@ -870,13 +870,13 @@
     "role": "Staff Engineer @ HelloFresh",
     "headline": "Senior Software Engineer",
     "location": "Berlin, Germany",
-    "fit": 80,
+    "fit": 85,
     "match": "strong",
-    "reason": "Senior Software Engineer with Python, Postgres, open to new opportunities from Q1 2027.",
+    "reason": "Senior Software Engineer in Berlin with Python, Postgres, explicitly open to new opportunities from Q1 2027.",
     "evidence": "Backend at Raisin: Python/Django, Postgres, Kafka. Open to new opportunities from Q1 2027.",
     "evidenceVerified": true,
     "concerns": "",
-    "finalScore": 71,
+    "finalScore": 75,
     "bestRoute": {
      "owner": "priya",
      "ownerName": "Priya Nair",
@@ -928,8 +928,8 @@
     "location": "Berlin, Germany",
     "fit": 59,
     "match": "partial",
-    "reason": "Senior Software Engineer with Python but no explicit Postgres or openness stated.",
-    "evidence": "Senior Software Engineer @ Moss (2023-09 to now); Skills: FastAPI, Python",
+    "reason": "Senior Software Engineer in Berlin with Python but no explicit Postgres or openness stated.",
+    "evidence": "Senior Software Engineer @ Moss (2023-09 to now)",
     "evidenceVerified": true,
     "concerns": "No explicit Postgres or openness stated.",
     "finalScore": 61,
@@ -965,8 +965,8 @@
     "location": "Berlin, Germany",
     "fit": 59,
     "match": "partial",
-    "reason": "Senior Backend Engineer with PostgreSQL and Python skills but no explicit openness to new role.",
-    "evidence": "Senior Backend Engineer @ Taxfix (2025-04 to now); Skills: PostgreSQL, FastAPI, Go, Java, Django, Node.js",
+    "reason": "Senior Backend Engineer in Berlin with Postgres and Python skills but no explicit openness to new role.",
+    "evidence": "Senior Backend Engineer @ Taxfix (2025-04 to now)",
     "evidenceVerified": true,
     "concerns": "No explicit openness to new role stated.",
     "finalScore": 57,
@@ -1018,7 +1018,7 @@
     "location": "Berlin, Germany",
     "fit": 59,
     "match": "partial",
-    "reason": "Senior Backend Engineer with Python but no explicit Postgres or openness to new role stated.",
+    "reason": "Senior Backend Engineer in Berlin with Python but no explicit Postgres or openness stated.",
     "evidence": "Senior Backend Engineer @ Langdock (2020-11 to now)",
     "evidenceVerified": true,
     "concerns": "No explicit Postgres or openness to new role stated.",
@@ -1071,10 +1071,10 @@
     "location": "Berlin, Germany",
     "fit": 59,
     "match": "partial",
-    "reason": "Senior Backend Engineer with Python and PostgreSQL skills, currently employed but openness not explicitly stated.",
+    "reason": "Senior Backend Engineer in Berlin with Python and PostgreSQL skills, currently employed but openness not explicitly stated.",
     "evidence": "Python and PostgreSQL person. Designing the shipment data platform at Forto.",
     "evidenceVerified": true,
-    "concerns": "Openness to new role not explicitly stated.",
+    "concerns": "No explicit openness to new role stated.",
     "finalScore": 55,
     "bestRoute": {
      "owner": "tom",
@@ -1119,6 +1119,60 @@
    },
    {
     "rank": 8,
+    "id": "linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
+    "name": "Chaitanya Mukhopadhyay",
+    "linkedin": "https://www.linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
+    "isGroupMember": false,
+    "role": "Senior Backend Engineer @ Enpal",
+    "headline": "Senior Backend Engineer at Enpal",
+    "location": "Frankfurt, Germany",
+    "fit": 59,
+    "match": "partial",
+    "reason": "Senior Backend Engineer with Postgres and Python skills but located in Frankfurt, no explicit openness stated.",
+    "evidence": "Senior Backend Engineer @ Enpal (2025-03 to now)",
+    "evidenceVerified": true,
+    "concerns": "Location not Berlin, no explicit openness stated.",
+    "finalScore": 53,
+    "bestRoute": {
+     "owner": "jonas",
+     "ownerName": "Jonas Weber",
+     "score": 21,
+     "strength": "light",
+     "signals": [
+      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
+      "last message 409 days ago",
+      "LinkedIn connection since 2018-01 (8.9 years)"
+     ],
+     "breakdown": {
+      "volume": 9,
+      "balance": 0,
+      "recency": 2,
+      "tenure": 10,
+      "personal": 0
+     }
+    },
+    "runnerUp": {
+     "owner": "lerato",
+     "ownerName": "Lerato Mokoena",
+     "score": 11,
+     "strength": "weak",
+     "signals": [
+      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
+      "last message 563 days ago",
+      "LinkedIn connection since 2026-02 (0.8 years)"
+     ],
+     "breakdown": {
+      "volume": 9,
+      "balance": 0,
+      "recency": 1,
+      "tenure": 1,
+      "personal": 0
+     }
+    },
+    "dataNotes": []
+   },
+   {
+    "rank": 9,
     "id": "linkedin.com/in/jackson-varkey",
     "name": "Jackson Varkey",
     "linkedin": "https://www.linkedin.com/in/jackson-varkey",
@@ -1128,10 +1182,10 @@
     "location": "Berlin, Germany",
     "fit": 50,
     "match": "partial",
-    "reason": "Backend Engineer with PostgreSQL but no explicit Python or openness stated.",
-    "evidence": "Backend Engineer @ Tier Mobility (2024-01 to now); Skills: Django, Next.js, Java, PostgreSQL",
+    "reason": "Backend Engineer in Berlin with PostgreSQL but no explicit Python or seniority or openness stated.",
+    "evidence": "Backend Engineer @ Tier Mobility (2024-01 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit Python or openness stated.",
+    "concerns": "No explicit Python, seniority or openness stated.",
     "finalScore": 48,
     "bestRoute": {
      "owner": "jonas",
@@ -1172,60 +1226,6 @@
     "dataNotes": []
    },
    {
-    "rank": 9,
-    "id": "linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
-    "name": "Chaitanya Mukhopadhyay",
-    "linkedin": "https://www.linkedin.com/in/chaitanya-mukhopadhyay-k396c30",
-    "isGroupMember": false,
-    "role": "Senior Backend Engineer @ Enpal",
-    "headline": "Senior Backend Engineer at Enpal",
-    "location": "Frankfurt, Germany",
-    "fit": 50,
-    "match": "partial",
-    "reason": "Senior Backend Engineer with Postgres and Python skills but no explicit openness to new role.",
-    "evidence": "Stack: Kubernetes, Rust, PostgreSQL, Redis, FastAPI",
-    "evidenceVerified": false,
-    "concerns": "No explicit openness to new role.",
-    "finalScore": 46,
-    "bestRoute": {
-     "owner": "jonas",
-     "ownerName": "Jonas Weber",
-     "score": 21,
-     "strength": "light",
-     "signals": [
-      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
-      "last message 409 days ago",
-      "LinkedIn connection since 2018-01 (8.9 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 2,
-      "tenure": 10,
-      "personal": 0
-     }
-    },
-    "runnerUp": {
-     "owner": "lerato",
-     "ownerName": "Lerato Mokoena",
-     "score": 11,
-     "strength": "weak",
-     "signals": [
-      "1 message (0 sent / 1 received, one-way, incoming only) in 1 conversation",
-      "last message 563 days ago",
-      "LinkedIn connection since 2026-02 (0.8 years)"
-     ],
-     "breakdown": {
-      "volume": 9,
-      "balance": 0,
-      "recency": 1,
-      "tenure": 1,
-      "personal": 0
-     }
-    },
-    "dataNotes": []
-   },
-   {
     "rank": 10,
     "id": "linkedin.com/in/samaksh-mahajan",
     "name": "Samaksh Mahajan",
@@ -1237,9 +1237,9 @@
     "fit": 50,
     "match": "partial",
     "reason": "Senior Backend Engineer with Python but no explicit Postgres or openness to new role, remote location.",
-    "evidence": "Senior Backend Engineer @ Enpal (2021-03 to now); Skills: FastAPI, Kotlin, Terraform, Python, Django, React",
+    "evidence": "Senior Backend Engineer @ Enpal (2021-03 to now)",
     "evidenceVerified": true,
-    "concerns": "No explicit Postgres or openness to new role; remote location.",
+    "concerns": "Remote location and no explicit openness to new role.",
     "finalScore": 44,
     "bestRoute": {
      "owner": "jonas",
